@@ -1,0 +1,45 @@
++ git clone --branch main https://github.com/mdd-97/rdsu-keyscan-Minachev.git /home/user/rdsu-lab08/verify-package.0HaZuG9W/package
+Cloning into '/home/user/rdsu-lab08/verify-package.0HaZuG9W/package'...
+++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package rev-parse HEAD
++ [[ 62d40e30071c4a4181f0f40e1ef25c1ffe5707cb = 62d40e30071c4a4181f0f40e1ef25c1ffe5707cb ]]
++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package cat-file -t refs/tags/lab08
++ grep '^tag$'
+tag
++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package tag -l lab08
+++ cat /home/user/rdsu-lab08/latest-main-candidate-verification.txt
++ source=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08
++ for f in keyscan.c configure.ac Makefile.am test-notty.sh notty.expected
++ cmp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/keyscan.c /home/user/rdsu-lab08/verify-package.0HaZuG9W/package/keyscan.c
++ for f in keyscan.c configure.ac Makefile.am test-notty.sh notty.expected
++ cmp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/configure.ac /home/user/rdsu-lab08/verify-package.0HaZuG9W/package/configure.ac
++ for f in keyscan.c configure.ac Makefile.am test-notty.sh notty.expected
++ cmp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/Makefile.am /home/user/rdsu-lab08/verify-package.0HaZuG9W/package/Makefile.am
++ for f in keyscan.c configure.ac Makefile.am test-notty.sh notty.expected
++ cmp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/test-notty.sh /home/user/rdsu-lab08/verify-package.0HaZuG9W/package/test-notty.sh
++ for f in keyscan.c configure.ac Makefile.am test-notty.sh notty.expected
++ cmp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/notty.expected /home/user/rdsu-lab08/verify-package.0HaZuG9W/package/notty.expected
++ cmp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/specs/rdsu-keyscan.spec /home/user/rdsu-lab08/verify-package.0HaZuG9W/package/rdsu-keyscan.spec
++ cd /home/user/rdsu-lab08/verify-package.0HaZuG9W/package
++ autoreconf -fisv
++ mkdir build
++ cd build
++ ../configure --enable-keypad --with-margin=2
++ make V=1
++ make check
++ echo 'package-positive exit=0'
++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package ls-files --others --exclude-standard
++ test '!' -s /home/user/rdsu-lab08/verify-package.0HaZuG9W/unignored.list
++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package status --short
++ test '!' -s /home/user/rdsu-lab08/verify-package.0HaZuG9W/final-status.log
++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package ls-files
++ grep -E '^(configure|Makefile.in|config.h.in|config.h|aclocal.m4|compile|depcomp|test-driver)$'
++ :
++ test '!' -s /home/user/rdsu-lab08/verify-package.0HaZuG9W/tracked-generated.list
++ git -C /home/user/rdsu-lab08/verify-package.0HaZuG9W/package log -1 '--format=PACKAGE %H'
++ echo 'Core sources and spec equal to tested main candidate and RPM sources'
++ echo PACKAGE_GITHUB_ACCEPTANCE_PASS
++ cat /home/user/rdsu-lab08/verify-package.0HaZuG9W/summary.log
+package-positive exit=0
+PACKAGE 62d40e30071c4a4181f0f40e1ef25c1ffe5707cb
+Core sources and spec equal to tested main candidate and RPM sources
+PACKAGE_GITHUB_ACCEPTANCE_PASS

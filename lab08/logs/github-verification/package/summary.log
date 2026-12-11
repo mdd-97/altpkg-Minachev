@@ -1,0 +1,4 @@
+package-positive exit=0
+PACKAGE 62d40e30071c4a4181f0f40e1ef25c1ffe5707cb
+Core sources and spec equal to tested main candidate and RPM sources
+PACKAGE_GITHUB_ACCEPTANCE_PASS

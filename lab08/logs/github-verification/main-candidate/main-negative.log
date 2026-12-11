@@ -1,0 +1,66 @@
+PASS 01-syntax
+FAIL 02-required-library-profile
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+AssertionError: keyscan required library check missing
+PASS 03-generate
+PASS 04-manual-pty
+FAIL 05-config-enabled
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:47:(.text.startup+0x157): undefined reference to `mvwprintw'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:48:(.text.startup+0x15f): undefined reference to `wrefresh'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:45:(.text.startup+0x16c): undefined reference to `wgetch'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:51:(.text.startup+0x17b): undefined reference to `delwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:51:(.text.startup+0x180): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:26:(.text.startup+0x1b6): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:29:(.text.startup+0x1df): undefined reference to `endwin'
+ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+make[1]: *** [Makefile:578: keyscan] Error 1
+make[1]: Leaving directory '/tmp/.private/user/lab08-check.qtuNBVEs/key-enable'
+make: *** [Makefile:481: all] Error 2
+FAIL 06-config-disabled
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:47:(.text.startup+0x147): undefined reference to `mvwprintw'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:48:(.text.startup+0x14f): undefined reference to `wrefresh'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:45:(.text.startup+0x15c): undefined reference to `wgetch'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:51:(.text.startup+0x16b): undefined reference to `delwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:51:(.text.startup+0x170): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:26:(.text.startup+0x1a6): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:29:(.text.startup+0x1cf): undefined reference to `endwin'
+ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+make[1]: *** [Makefile:578: keyscan] Error 1
+make[1]: Leaving directory '/tmp/.private/user/lab08-check.qtuNBVEs/key-disable'
+make: *** [Makefile:481: all] Error 2
+FAIL 07-test-negative-restored
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:47:(.text.startup+0x157): undefined reference to `mvwprintw'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:48:(.text.startup+0x15f): undefined reference to `wrefresh'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:45:(.text.startup+0x16c): undefined reference to `wgetch'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:51:(.text.startup+0x17b): undefined reference to `delwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:51:(.text.startup+0x180): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:26:(.text.startup+0x1b6): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build/../no-tests-src/keyscan.c:29:(.text.startup+0x1df): undefined reference to `endwin'
+ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+make[1]: *** [Makefile:373: keyscan] Error 1
+make[1]: Leaving directory '/tmp/.private/user/lab08-check.qtuNBVEs/no-tests-build'
+make: *** [Makefile:276: all] Error 2
+FAIL 08-outtree-recreated
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:47:(.text.startup+0x157): undefined reference to `mvwprintw'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:48:(.text.startup+0x15f): undefined reference to `wrefresh'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:45:(.text.startup+0x16c): undefined reference to `wgetch'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:51:(.text.startup+0x17b): undefined reference to `delwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:51:(.text.startup+0x180): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:26:(.text.startup+0x1b6): undefined reference to `endwin'
+ld: /tmp/.private/user/lab08-check.qtuNBVEs/keyscan/keyscan.c:29:(.text.startup+0x1df): undefined reference to `endwin'
+ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+make[1]: *** [Makefile:578: keyscan] Error 1
+make[1]: Leaving directory '/tmp/.private/user/lab08-check.qtuNBVEs/key-extra'
+make: *** [Makefile:481: all] Error 2
+PASS 09-rhasher-readline
+PASS 10-rhasher-getline
+PASS 11-pkg-config-help
+FAIL 12-isolated-live
+# 13: RECORDED RPM build and installed PTY logs (no Gear rebuild)
+PASS 13-package-recorded
+PASS=7 FAIL=6 SKIP=0

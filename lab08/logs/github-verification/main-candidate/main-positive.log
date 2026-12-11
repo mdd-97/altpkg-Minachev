@@ -1,0 +1,15 @@
+PASS 01-syntax
+PASS 02-required-library-profile
+PASS 03-generate
+PASS 04-manual-pty
+PASS 05-config-enabled
+PASS 06-config-disabled
+PASS 07-test-negative-restored
+PASS 08-outtree-recreated
+PASS 09-rhasher-readline
+PASS 10-rhasher-getline
+PASS 11-pkg-config-help
+PASS 12-isolated-live
+# 13: RECORDED RPM build and installed PTY logs (no Gear rebuild)
+PASS 13-package-recorded
+PASS=13 FAIL=0 SKIP=0

@@ -1,0 +1,5 @@
+-D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -lrhash -lreadline
+-lrhash
+-lreadline
+  --disable-keypad        disable function key recognition
+  --with-margin=N         window margin in columns (default 2)

@@ -1,0 +1,6 @@
+main-positive exit=0
+main-negative exit=1
+main-restored exit=0
+MAIN_CANDIDATE be254d367c60f06b8acf1c2a56da8288c6573a19
+Separate package publication and final lab08 tags pending
+MAIN_CANDIDATE_ACCEPTANCE_PASS

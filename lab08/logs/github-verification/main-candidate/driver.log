@@ -1,0 +1,61 @@
++ git clone --branch dev https://github.com/mdd-97/altpkg-Minachev.git /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main
+Cloning into '/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main'...
+++ git -C /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main rev-parse HEAD
++ [[ be254d367c60f06b8acf1c2a56da8288c6573a19 = be254d367c60f06b8acf1c2a56da8288c6573a19 ]]
++ lab=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08
++ export CPPFLAGS=-I/home/user/rdsu-lab08/tools/usr/include
++ CPPFLAGS=-I/home/user/rdsu-lab08/tools/usr/include
++ export 'LDFLAGS=-L/home/user/rdsu-lab08/tools/usr/lib64 -Wl,-rpath,/home/user/rdsu-lab08/tools/usr/lib64'
++ LDFLAGS='-L/home/user/rdsu-lab08/tools/usr/lib64 -Wl,-rpath,/home/user/rdsu-lab08/tools/usr/lib64'
++ export PKG_CONFIG_PATH=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/rhasher:/home/user/rdsu-lab08/tools/usr/lib64/pkgconfig
++ PKG_CONFIG_PATH=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/rhasher:/home/user/rdsu-lab08/tools/usr/lib64/pkgconfig
++ runcheck main-positive success
++ local name=main-positive expected=success rc=0
++ RDSU_CHECK_LOGDIR=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main-positive-details
++ bash /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/check/check-lab08.sh
++ printf '%s exit=%s\n' main-positive 0
++ [[ success = success ]]
++ test 0 = 0
++ cp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/configure.ac /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/profile.saved
++ sed -i '/^AC_CHECK_LIB(\[ncurses\]/d' /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/configure.ac
++ runcheck main-negative failure
++ local name=main-negative expected=failure rc=0
++ RDSU_CHECK_LOGDIR=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main-negative-details
++ bash /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/check/check-lab08.sh
++ rc=1
++ printf '%s exit=%s\n' main-negative 1
++ [[ failure = success ]]
++ test 1 '!=' 0
++ grep '^FAIL 02-required-library-profile' /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main-negative.log
+FAIL 02-required-library-profile
++ cp /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/profile.saved /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/keyscan/configure.ac
++ runcheck main-restored success
++ local name=main-restored expected=success rc=0
++ RDSU_CHECK_LOGDIR=/home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main-restored-details
++ bash /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main/lab08/check/check-lab08.sh
++ printf '%s exit=%s\n' main-restored 0
++ [[ success = success ]]
++ test 0 = 0
++ for p in keyscan rhasher
++ for p in keyscan rhasher
++ git -C /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main ls-files --others --exclude-standard lab08/keyscan lab08/rhasher
++ test '!' -s /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/unignored-main.list
++ git -C /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main ls-files lab08/keyscan lab08/rhasher
++ grep -E '/(configure|Makefile.in|config.h.in|config.h|aclocal.m4|compile|depcomp|test-driver)$'
++ :
++ test '!' -s /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/tracked-generated.list
++ git -C /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main status --short
++ test '!' -s /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/final-status.log
++ git -C /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main tag -l
++ grep '^lab07$' /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/tags.log
+lab07
++ git -C /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/main log -1 '--format=MAIN_CANDIDATE %H'
++ echo 'Separate package publication and final lab08 tags pending'
++ echo MAIN_CANDIDATE_ACCEPTANCE_PASS
++ cat /home/user/rdsu-lab08/verify-main-candidate.tWNspT5w/summary.log
+main-positive exit=0
+main-negative exit=1
+main-restored exit=0
+MAIN_CANDIDATE be254d367c60f06b8acf1c2a56da8288c6573a19
+Separate package publication and final lab08 tags pending
+MAIN_CANDIDATE_ACCEPTANCE_PASS

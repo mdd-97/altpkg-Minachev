@@ -1,0 +1,7 @@
+make  all-am
+make[1]: Entering directory '/home/user/rdsu-lab08/verify-package.0HaZuG9W/package/build'
+depbase=`echo keyscan.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I..    -Wall -Wextra -Werror -g -g -O2 -MT keyscan.o -MD -MP -MF $depbase.Tpo -c -o keyscan.o ../keyscan.c &&\
+mv -f $depbase.Tpo $depbase.Po
+gcc -Wall -Wextra -Werror -g -g -O2   -o keyscan keyscan.o  -lncurses 
+make[1]: Leaving directory '/home/user/rdsu-lab08/verify-package.0HaZuG9W/package/build'

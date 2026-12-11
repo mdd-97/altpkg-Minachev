@@ -1,0 +1,2 @@
+PTY PASS keypad=yes margin=2 F1_name=yes exit=0 transcript=/tmp/.private/user/lab08-check.qtuNBVEs/manual-on.typescript
+PTY PASS keypad=no margin=5 F1_name=no exit=0 transcript=/tmp/.private/user/lab08-check.qtuNBVEs/manual-off.typescript
