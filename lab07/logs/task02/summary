@@ -1,0 +1,52 @@
+  208 17554 /home/user/rdsu-lab07/repo/lab07/logs/task02/no-follow
+  749 66331 /home/user/rdsu-lab07/repo/lab07/logs/task02/follow
+  957 83885 total
+PID-prefixed/total: 749
+749
+successful execve: 9
+1438  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1438  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  rt_sigaction(SIGCHLD, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1439
+1439  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1439, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1440
+1440  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1440, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1441
+1441  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1441, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1442
+1442  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1442, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1443
+1443  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1443, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1444
+1444  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1444, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1445
+1445  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1445, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1446
+1446  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1446, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+debug frames:
+write(3, "hello", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(demo+0x6b) [0x11e4]
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(main+0x2d) [0x124e]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(_start+0x20) [0x10b0]
++++ exited with 0 +++
+stripped frames:
+write(3, "hello", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x11e4]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x124e]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x10b0]
++++ exited with 0 +++
+TASK02_CAPTURED

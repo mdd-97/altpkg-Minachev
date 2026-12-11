@@ -1,0 +1,3 @@
+execve("/bin/true", ["/bin/true"], 0x7ffd21ff56b0 /* 22 vars */) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

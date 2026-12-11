@@ -1,0 +1,17 @@
+A	.gear/rules
+A	.gitignore
+A	check/sequence-handler-error.expected
+A	check/sequence-normal.expected
+A	check/sequence-read-error.expected
+A	check/sequence-signals.expected
+A	check/test-sequence.py
+A	check/test-sequence.sh
+A	rdsu-trace.spec
+A	sources/Makefile
+A	sources/calls.c
+A	sources/fixed-rand.c
+A	sources/keep-unlink.c
+A	sources/levels.c
+A	sources/move.c
+A	sources/random-demo.c
+A	sources/sequence.c

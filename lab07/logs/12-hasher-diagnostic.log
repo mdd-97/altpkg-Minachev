@@ -1,0 +1,31 @@
+    PID    PPID     ELAPSED COMMAND
+   1843       1       01:27 /usr/lib/systemd/systemd --user
+   1845    1843       01:27 (sd-pam)
+   1867    1864       01:25 sshd: user@notty
+   1868    1867       01:25 bash -c test "$(hostname -s)" = rdsu-alt && bash /home/user/rdsu-lab07/repo/lab07/env/04-package-prepare.sh; rc=$?; tail -15 /home/user/rdsu-lab07/repo/lab07/logs/package-build-initial.log; exit "$rc"
+   1870    1868       01:25 bash /home/user/rdsu-lab07/repo/lab07/env/04-package-prepare.sh
+   1891    1870       01:24 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+   1981    1891       01:23 /bin/sh -efu /bin/gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+   1993    1981       01:23 /bin/sh -ef /bin/hsh --lazy --workdir=/home/user/rdsu-lab07/hasher /tmp/.private/user/gear.3VMUxoFU/work/pkg.tar
+   2023    1993       01:23 /bin/sh -ef /bin/mkaptbox --no-lock /home/user/rdsu-lab07/hasher
+   2088    2023       01:21 apt-get update -qq
+   2089    2088       01:21 /usr/lib/apt/apt-get update -qq
+   2097    2089       01:21 /usr/lib64/apt/methods/gpg
+   2098    2089       01:21 /usr/lib64/apt/methods/http
+   2100    2089       00:43 /usr/lib64/apt/methods/xz
+   2105    2102       00:32 sshd: user@pts/0
+   2106    2105       00:32 -bash
+   2155    2152       00:00 sshd: user@notty
+   2156    2155       00:00 bash -c test "$(hostname -s)" = rdsu-alt && ps -u user -o pid,ppid,etime,args | tail -23; ls -l /home/user/rdsu-lab07/repo/lab07/logs/package*; find /home/user/rdsu-lab07/hasher -maxdepth 3 -type f | head -15; cat /home/user/rdsu-lab07/package/.gear/rules
+   2158    2156       00:00 ps -u user -o pid,ppid,etime,args
+   2159    2156       00:00 tail -23
+-rw-r--r-- 1 user user   0 Dec 11 16:45 /home/user/rdsu-lab07/repo/lab07/logs/package-build-initial.log
+-rw-r--r-- 1 user user 404 Dec 11 16:45 /home/user/rdsu-lab07/repo/lab07/logs/package-stage-after.log
+-rw-r--r-- 1 user user 880 Dec 11 16:45 /home/user/rdsu-lab07/repo/lab07/logs/package-stage-before.log
+/home/user/rdsu-lab07/hasher/aptbox/apt-cache
+/home/user/rdsu-lab07/hasher/aptbox/apt-config
+/home/user/rdsu-lab07/hasher/aptbox/setarch
+/home/user/rdsu-lab07/hasher/aptbox/regenbasedir
+/home/user/rdsu-lab07/hasher/aptbox/apt-get
+/home/user/rdsu-lab07/hasher/pid
+tar: . name=rdsu-trace-1.0

@@ -1,0 +1,27 @@
+Package: ltrace
+Version: 0.7.91.0.198.git82c6640-alt7:sisyphus+332092.100.1.1@1697644151
+Depends: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.14)(64bit), libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.3)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.33)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.38)(64bit), libc.so.6(GLIBC_2.4)(64bit), libdw.so.1()(64bit) (>= set:lfHyMzbVEzs4RkC8WjZJP9uNDp08gdEwxZdHcXd2qISmAIGq3MN40Swqfe2yxOkRsXk2up8QZoPpeDMa), libdw.so.1(ELFUTILS_0.122)(64bit), libdw.so.1(ELFUTILS_0.127)(64bit), libdw.so.1(ELFUTILS_0.156)(64bit), libdw.so.1(ELFUTILS_0.158)(64bit), libelf.so.1()(64bit) (>= set:kgQgxMb8Ix70GMrvJfi8rVt1q2yHaCxOoBZ4hKC), libelf.so.1(ELFUTILS_1.0)(64bit), rtld(GNU_HASH)
+Filename: ltrace-0.7.91.0.198.git82c6640-alt7.x86_64.rpm
+Package: glibc-devel-static
+Version: 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848
+Depends: glibc-devel (= 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2)
+Filename: glibc-devel-static-2.38.0.223.f053ff-alt1.p11.1.x86_64.rpm
+Package: moreutils
+Version: 0.69-alt1:sisyphus+341473.100.1.1@1708988897
+Depends: /lib64/ld-linux-x86-64.so.2, /usr/bin/perl, libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.3)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.33)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.38)(64bit), libc.so.6(GLIBC_2.4)(64bit), libc.so.6(GLIBC_2.7)(64bit), perl(File/Basename.pm), perl(File/Path.pm), perl(File/Spec.pm), perl(File/Temp.pm), perl(Getopt/Long.pm), perl(Getopt/Std.pm), perl(IO/Handle.pm), perl(IPC/Run.pm), perl(POSIX.pm), perl(Time/HiRes.pm), rtld(GNU_HASH)
+Filename: moreutils-0.69-alt1.x86_64.rpm
+/bin/rpm2cpio
+/bin/cpio
+/bin/curl
+# ftp.altlinux.org (ALT Linux, Moscow)
+
+# ALT Platform 11
+#rpm [p11] ftp://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64 classic
+#rpm [p11] ftp://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64-i586 classic
+#rpm [p11] ftp://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/noarch classic
+
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64 classic
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/x86_64-i586 classic
+rpm [p11] http://ftp.altlinux.org/pub/distributions/ALTLinux p11/branch/noarch classic
+
+#rpm [p11] rsync://ftp.altlinux.org/ALTLinux p11/branch/x86_64 classic

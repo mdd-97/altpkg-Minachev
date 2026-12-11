@@ -1,0 +1,22 @@
+---normal rc=0---
+step 0 read=3
+step 1 read=3
+step 2 read=3
+step 3 read=3
+step 4 read=3
+step 5 read=3
+complete
+---read-error rc=20---
+error read: Input/output error
+---signals rc=0---
+step 0 read=3
+SIGUSR1 info
+SIGUSR2 tick
+step 1 read=0
+SIGUSR2 tick
+signal limit
+---handler-error rc=-12---
+error sigaction USR2: Operation not permitted
+step 0 read=3
++++ killed by SIGUSR2 +++
+SEQUENCE_TESTS_FAIL=0

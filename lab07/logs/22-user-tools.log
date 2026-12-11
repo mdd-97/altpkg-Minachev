@@ -1,0 +1,42 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 144.9k 100 144.9k   0      0 358.9k      0                              0100 144.9k 100 144.9k   0      0 353.9k      0                              0100 144.9k 100 144.9k   0      0 349.1k      0                              0
+ltrace-0.7.91.0.198.git82c6640-alt7.x86_64
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 20  7.33M  20  1.46M   0      0  1.32M      0   00:05   00:01   00:04  1.45M 33  7.33M  33  2.45M   0      0  1.15M      0   00:06   00:02   00:04  1.20M 46  7.33M  46  3.42M   0      0  1.09M      0   00:06   00:03   00:03  1.13M 59  7.33M  59  4.35M   0      0  1.05M      0   00:06   00:04   00:02  1.08M 70  7.33M  70  5.18M   0      0  1.01M      0   00:07   00:05   00:02  1.03M 79  7.33M  79  5.81M   0      0 970.7k      0   00:07   00:06   00:01 885.8k 91  7.33M  91  6.68M   0      0 959.9k      0   00:07   00:07         865.5k100  7.33M 100  7.33M   0      0 930.9k      0   00:08   00:08         865.5k100  7.33M 100  7.33M   0      0 930.8k      0   00:08   00:08         865.5k100  7.33M 100  7.33M   0      0 930.6k      0   00:08   00:08         865.5k
+glibc-devel-static-2.38.0.223.f053ff-alt1.p11.1.x86_64
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  53788 100  53788   0      0 288.4k      0                              0100  53788 100  53788   0      0 285.9k      0                              0100  53788 100  53788   0      0 283.8k      0                              0
+moreutils-0.69-alt1.x86_64
+70277882a6abb5614b4398b725b6f6ba7241c2b90167664585042161be499cf7  glibc-devel-static-2.38.0.223.f053ff-alt1.p11.1.x86_64.rpm
+9559bd2645880ca45de4f51cc75ff206585e13169c369b6af2ebe81c1e35e8eb  ltrace-0.7.91.0.198.git82c6640-alt7.x86_64.rpm
+20e5bda5f1f3c9ada466174e69f56fc4bf1876620d60521ff8b1e027009e6d9b  moreutils-0.69-alt1.x86_64.rpm
+ltrace 0.7.91
+Copyright (C) 2010-2013 Petr Machata, Red Hat Inc.
+Copyright (C) 1997-2009 Juan Cespedes <cespedes@debian.org>.
+License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+	linux-vdso.so.1 (0x00007fec137ff000)
+	libelf.so.1 => /lib64/libelf.so.1 (0x00007fec13787000)
+	libdw.so.1 => /lib64/libdw.so.1 (0x00007fec136ec000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007fec13504000)
+	libz.so.1 => /lib64/libz.so.1 (0x00007fec134e6000)
+	libzstd.so.1 => /lib64/libzstd.so.1 (0x00007fec13440000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fec13801000)
+	liblzma.so.5 => /lib64/liblzma.so.5 (0x00007fec13412000)
+	libbz2.so.1 => /lib64/libbz2.so.1 (0x00007fec133f6000)
+EIO 5 Input/output error
+ENOSPC 28 No space left on device
+EACCES 13 Permission denied
+strlen('h')                                      = 5
+atoi('7')                                        = 7
+open('/', 1)                                     = 3
+write(3, 0x7ffc62493d3a, 5)                      = 5
+close(3)                                         = 0
++++ exited (status 0) +++
+sources/levels-static: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=69170c9e4d2907b455dc2392a18eda31116ab2df, for GNU/Linux 3.2.0, with debug_info, not stripped
+Couldn't find .dynsym or .dynstr in "/proc/8551/exe"
+ltrace_exit=1

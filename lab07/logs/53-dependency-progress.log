@@ -1,0 +1,13 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+<86>Dec 11 16:24:32 groupadd[19214]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 16:24:32 groupadd[19214]: new group: name=rooter, GID=1003
+<86>Dec 11 16:24:33 useradd[19220]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 16:24:33 groupadd[19229]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 11 16:24:33 groupadd[19229]: group added to /etc/gshadow: name=builder
+<86>Dec 11 16:24:33 groupadd[19229]: new group: name=builder, GID=1004
+<86>Dec 11 16:24:33 useradd[19235]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+2026-12-11T19:25:20+03:00

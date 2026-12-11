@@ -1,0 +1,34 @@
+-rw-r--r-- 1 user user 537 Sep 30 19:01 /home/user/.hasher/config
+-rw------- 1 user user 164 Sep 30 18:22 /home/user/.rpmmacros
+# сопровождающий пакета: попадает в поле Packager собранных пакетов
+packager="Damir Minachev <mdd97@yandex.ru>"
+# отключить проверки, неприменимые при локальной сборке:
+# gpg — пакеты не подписываются ключом; packager и changelog — сопровождающий и автор записи changelog не зарегистрированы в репозитории ALT
+no_sisyphus_check="gpg,packager,changelog"
+%_topdir	%homedir/RPM
+#%_tmppath	%homedir/tmp
+
+# %packager	Joe Hacker <joe@email.address>
+# %_gpg_name	joe@email.address
+%packager Damir Minachev <mdd97@yandex.ru>
+Usage: gear-hsh [options] [hasher options] [gear options]
+
+Options:
+  -v, --verbose      print a message for each action;
+  -V, --version      print program version and exit;
+  -h, --help         show this text and exit.
+
+Report bugs to https://bugzilla.altlinux.org/
+
+check-build-modes.sh
+check-debuginfo-local.sh
+check-debuginfo.sh
+check-elf.sh
+check-hasher-remote.sh
+check-hasher.sh
+check-loopback.sh
+check-memory.sh
+check-stack.sh
+check-strip.sh
+install-debug-in-hasher.sh
+prepare-hasher.sh

@@ -1,0 +1,16 @@
+rm 'sources/calls.c'
+rm 'sources/fixed-rand.c'
+rm 'sources/keep-unlink.c'
+rm 'sources/levels.c'
+rm 'sources/move.c'
+rm 'sources/random-demo.c'
+[main d59d00d] Keep standalone package focused on sequence and its four tests
+ 8 files changed, 41 insertions(+), 73 deletions(-)
+ create mode 100644 README.md
+ delete mode 100644 sources/calls.c
+ delete mode 100644 sources/fixed-rand.c
+ delete mode 100644 sources/keep-unlink.c
+ delete mode 100644 sources/levels.c
+ delete mode 100644 sources/move.c
+ delete mode 100644 sources/random-demo.c
+FINAL_PACKAGE_PASS

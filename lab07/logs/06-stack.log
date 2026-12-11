@@ -1,0 +1,42 @@
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/lib64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/lib64/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/lib64/libcap.so.2", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/lib64/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+execve("/bin/ls", ["/bin/ls", "sources"], 0x7fff9fc1ac78 /* 22 vars */) = 0
+brk(NULL)                               = 0x564aca354000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=48123, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 48123, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f08e1075000
+close(3</etc/ld.so.cache>)              = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/lib64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libtinfo.so.6.5>
+write(3, "hello", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450] ../sysdeps/unix/sysv/linux/write.c:26
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x11e4]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x124e]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b] ../sysdeps/nptl/libc_start_call_main.h:58
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44] ../csu/libc-start.c:360
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x10b0]
++++ exited with 0 +++
+hsh - build package using hasher utilities.
+
+Usage: hsh [options] [<path-to-workdir>] <package>...
+  or:  hsh [options] --workdir=DIR <package>...
+  or:  hsh [options] --initroot-only [<path-to-workdir>]
+  or:  hsh [options] --initroot-only --workdir=DIR
+  or:  hsh [options] --cleanup-only [<path-to-workdir>]
+  or:  hsh [options] --cleanup-only --workdir=DIR
+  or:  hsh [options] --printenv-only [<path-to-workdir>]
+  or:  hsh [options] --printenv-only --workdir=DIR
+
+<path-to-workdir> must be valid writable directory.
+
+Options:
+  --apt-config=FILE                 path to custom apt.conf file;
+/bin/gear-commit

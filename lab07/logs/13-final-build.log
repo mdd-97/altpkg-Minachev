@@ -1,0 +1,23 @@
+true stderr/stdout lines:
+  3 /home/user/rdsu-lab07/repo/lab07/logs/task01/true.stderr
+  0 /home/user/rdsu-lab07/repo/lab07/logs/task01/true.stdout
+  3 total
+ls stderr/stdout lines:
+  162 /home/user/rdsu-lab07/repo/lab07/logs/task01/ls.stderr
+   15 /home/user/rdsu-lab07/repo/lab07/logs/task01/ls.stdout
+  177 total
+filter lines (including exit marker):
+full 163
+file 64
+openat 36
+path 3
+success 2
+controlled path/error filter:
+  4 /home/user/rdsu-lab07/repo/lab07/logs/task01/two-paths
+  4 /home/user/rdsu-lab07/repo/lab07/logs/task01/two-paths-success
+  8 total
+top 3 syscalls by calls:
+39 mmap
+35 openat
+23 close
+TASK01_PASS

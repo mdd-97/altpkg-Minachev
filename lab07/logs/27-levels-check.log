@@ -1,0 +1,13 @@
+strlen('h')                                      = 5
+atoi('7')                                        = 7
+open('/', 1)                                     = 3
+write(3, 0x7fff97fd8d8e, 5)                      = 5
+close(3)                                         = 0
++++ exited (status 0) +++
+Traceback (most recent call last):
+  File "/home/user/rdsu-lab07/repo/lab07/check/check-live.py", line 71, in <module>
+    assert 'PACKAGE_NEGATIVE_PASS' in t
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+FAIL 12 Hasher negative/restored (ISOLATED, RECORDED)
+PASS=11 FAIL=1 SKIP=1

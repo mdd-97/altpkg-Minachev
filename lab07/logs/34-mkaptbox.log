@@ -1,0 +1,92 @@
+	   [ "$unchecked_initroot_cache" = "$(cat -- "$cookie_file")" ]; then
+		compressor_prog=$(cat "$compressor_used")
+		$compressor_prog -d < "$aptbox_archive" |
+		tar -x &&
+			verbose "Unpacked $aptbox_archive." ||
+			fatal "Unpack of $aptbox_archive failed."
+		exit 0
+	fi
+fi
+
+# create apt/rpm skeleton directories.
+mkdir -p $verbose -- \
+	./etc/apt/{apt.conf,{sources,vendors}.list}.d \
+	./home/user \
+	./var/cache/apt/archives/partial \
+	./var/lib/apt/lists/partial \
+	./var/lib/rpm >&2
+
+# define apt variables.
+prog_apt_get="apt-get"
+prog_apt_cache="apt-cache"
+prog_apt_config="apt-config"
+apt_libdir=
+if [ -z "$apt_prefix" ]; then
+	apt_libdir="$LD_LIBRARY_PATH"
+else
+	[ -d "$apt_prefix" ] ||
+		fatal "$apt_prefix: directory not available."
+
+	if printf %s "$apt_prefix" |LC_ALL=C grep -qs '[`"$\]'; then
+		fatal "$apt_prefix: illegal symbols in apt prefix."
+	fi
+
+	slibdir="$(getconf SLIB ||:)"
+	[ -n "$slibdir" ] || slibdir="lib"
+
+	apt_libdir="$apt_prefix/$slibdir"
+	[ -d "$apt_libdir" ] ||
+		fatal "$apt_libdir: directory not available."
+
+	if [ -n "$LD_LIBRARY_PATH" ]; then
+		apt_libdir="$LD_LIBRARY_PATH:$apt_libdir"
+	fi
+
+	for n in apt-cache apt-config apt-get; do
+		prog="$apt_prefix/bin/$n"
+		[ -x "$prog" ] ||
+			fatal "$prog: program not available."
+		var="$(printf 'prog_%s' "$n" |tr - _)"
+		eval "$var=\"$(quote_shell "$prog")\""
+	done
+fi
+if printf %s "$apt_libdir" |LC_ALL=C grep -qs '[`"$\]'; then
+	fatal "$LD_LIBRARY_PATH: illegal symbols in LD_LIBRARY_PATH."
+fi
+
+# Create setarch wrapper.
+setarch=
+if setarch "${target:-$def_target}" true 2>/dev/null; then
+	setarch="setarch \"$(quote_shell "${target:-$def_target}")\""
+fi
+cat >setarch <<__EOF__
+#!/bin/sh -e
+exec $setarch "\$@"
+__EOF__
+chmod $verbose a+x setarch >&2
+
+# create aptbox version of ~/.rpmrc if necessary.
+aptbox_home=
+rpm_showrc="$("$aptbox/setarch" rpm --showrc)"
+current_arch="$(printf %s "$rpm_showrc" |sed -ne 's/^install arch[[:space:]]*:[[:space:]]*\([^[:space:]]\+\).*/\1/p')"
+[ -n "$current_arch" ] ||
+	current_arch="$(uname -m)"
+[ "$current_arch" != "${target:-$def_target}" ] &&
+	alternate_arch=1 ||
+	alternate_arch=
+if [ -n "$alternate_arch" ] &&
+   ! printf %s "$rpm_showrc" |
+     LC_ALL=C grep -qs "^compatible archs[[:space:]]*:.*\<${target:-$def_target}\>"; then
+	aptbox_home="$aptbox/home/user"
+	for f in "$HOME/.rpmrc" "$HOME/.rpmmacros"; do
+Dir::State "/home/user/rdsu-lab07/hasher/aptbox/var/lib/apt/";
+Dir::Cache "/home/user/rdsu-lab07/hasher/aptbox/var/cache/apt/";
+
+Dir::Etc::SourceList "/home/user/rdsu-lab07/hasher/aptbox/etc/apt/sources.list";
+Dir::Etc::preferences "/home/user/rdsu-lab07/hasher/aptbox/etc/apt/preferences";
+Dir::Etc::preferencesparts "/home/user/rdsu-lab07/hasher/aptbox/etc/apt/preferences.d";
+Dir::Etc::pkgpriorities "/home/user/rdsu-lab07/hasher/aptbox/etc/apt/pkgpriorities";
+RPM::RootDir "/home/user/rdsu-lab07/hasher/aptbox";
+APT::Install::Virtual "true";
+APT::Install::VirtualVersion "true";
+

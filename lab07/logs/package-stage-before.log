@@ -1,0 +1,37 @@
+?? .gear/
+?? .gitignore
+?? check/
+?? rdsu-trace.spec
+?? sources/
+.gear/rules
+check/sequence-handler-error.expected
+check/sequence-normal.expected
+check/sequence-read-error.expected
+check/sequence-signals.expected
+check/test-sequence.py
+check/test-sequence.sh
+sources/Makefile
+sources/calls.c
+sources/fixed-rand.c
+sources/keep-unlink.c
+sources/levels.c
+sources/move.c
+sources/random-demo.c
+sources/sequence.c
+add '.gear/rules'
+add '.gitignore'
+add 'check/sequence-handler-error.expected'
+add 'check/sequence-normal.expected'
+add 'check/sequence-read-error.expected'
+add 'check/sequence-signals.expected'
+add 'check/test-sequence.py'
+add 'check/test-sequence.sh'
+add 'rdsu-trace.spec'
+add 'sources/Makefile'
+add 'sources/calls.c'
+add 'sources/fixed-rand.c'
+add 'sources/keep-unlink.c'
+add 'sources/levels.c'
+add 'sources/move.c'
+add 'sources/random-demo.c'
+add 'sources/sequence.c'

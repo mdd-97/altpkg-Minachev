@@ -1,0 +1,22 @@
+/home/user/rdsu-lab07/repo/lab07/logs/task04/symbols-exe:                 U rand@GLIBC_2.2.5
+/home/user/rdsu-lab07/repo/lab07/logs/task04/symbols-exe:                 U srand@GLIBC_2.2.5
+/home/user/rdsu-lab07/repo/lab07/logs/task04/symbols-override:00000000000010f9 T rand
+	linux-vdso.so.1 (0x00007fe8c2ce3000)
+	/home/user/rdsu-lab07/repo/lab07/sources/fixed-rand.so (0x00007fe8c2cd3000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007fe8c2adf000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fe8c2ce5000)
+test 1192944629
+test 1512727140
+test 1208457927
+test 1699118881
+test 1797618412
+test 810087481
+test 976851133
+test 1393484952
+test 42
+test 42
+test 42
+test 42
+      1511:	binding file sources/random-demo [0] to /lib64/libc.so.6 [0]: normal symbol `srand' [GLIBC_2.2.5]
+      1511:	binding file sources/random-demo [0] to /home/user/rdsu-lab07/repo/lab07/sources/fixed-rand.so [0]: normal symbol `rand' [GLIBC_2.2.5]
+TASK04_PASS

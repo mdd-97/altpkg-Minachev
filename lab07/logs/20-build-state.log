@@ -1,0 +1,7 @@
+   6842    6831       03:45 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+   6932    6842       03:44 /bin/sh -efu /bin/gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+   6944    6932       03:44 /bin/sh -ef /bin/hsh --lazy --workdir=/home/user/rdsu-lab07/hasher /tmp/.private/user/gear.95cR2D3r/work/pkg.tar
+   7485    7484       00:53 apt-get -q -y -o RPM::PM=external -o Dir::Bin::rpm=hsh-rpmi-print-files install -- basesystem rpm-build>=0:4.0.4-alt21 kernel-headers-common>=0:1.1.4-alt1 sisyphus_check>=0:0.7.3 time
+   7486    7485       00:53 /usr/lib/apt/apt-get -q -y -o RPM::PM=external -o Dir::Bin::rpm=hsh-rpmi-print-files install -- basesystem rpm-build>=0:4.0.4-alt21 kernel-headers-common>=0:1.1.4-alt1 sisyphus_check>=0:0.7.3 time
+   7501    7500       00:00 bash -c test "$(hostname -s)" = rdsu-alt && tail -12 /home/user/rdsu-lab07/repo/lab07/logs/package-negative-summary.log; ps -u user -o pid,ppid,etime,args | grep -E "gear|apt-get|xz -d" | head -8
+   7505    7501       00:00 grep -E gear|apt-get|xz -d

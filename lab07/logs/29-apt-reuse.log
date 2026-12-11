@@ -1,0 +1,81 @@
+			shift
+			;;
+		--apt-prefix)
+			apt_prefix="$(opt_check_dir "$1" "$2")"
+			shift
+			;;
+		-f|--force) force=1
+			;;
+		--no-lock) no_lock=1
+			;;
+		--no-update) update=
+			;;
+		--repo) shift; repo="$1"
+			;;
+		--repo-bin) shift; repo_bin="$1"
+			;;
+		--repo-src) shift; repo_src="$1"
+			;;
+		--target) shift; target="$1"
+			[ -z "${target##[A-Za-z]*}" ] ||
+				fatal "--target: $target: invalid architecture."
+			;;
+		-u|--update) update=1
+			;;
+		--wait-lock) lock_nowait=
+			;;
+		--no-wait-lock) lock_nowait=1
+			;;
+		--without-stuff|--no-stuff) no_stuff=1
+			;;
+		--with-stuff) no_stuff=
+			;;
+		--) shift; break
+			;;
+		*) parse_common_option "$1"
+			;;
+	esac
+	shift
+done
+
+if [ -z "$workdir" ]; then
+	# Exactly one argument.
+	[ "$#" -ge 1 ] || show_usage 'Insufficient arguments.'
+	[ "$#" -le 1 ] || show_usage 'Too many arguments.'
+else
+	# At most one argument.
+	[ "$#" -le 1 ] || show_usage 'Too many arguments.'
+fi
+
+if [ "$#" -ge 1 ]; then
+	workdir="$1"
+	shift
+fi
+set_workdir
+
+lock_workdir
+
+[ -n "$no_stuff" ] ||
+	make_repo
+[ -n "$repo" ] || repo="$def_repo"
+repo="$(readlink -fv -- "$repo")"
+
+# does aptbox exist yet?
+if [ -e aptbox -o -L aptbox ]; then
+	[ -n "$force" ] || fatal "remove $aptbox first."
+	[ -d aptbox ] || fatal "$aptbox: invalid pathname."
+
+	# empty dir?
+	if rmdir -- aptbox 2>/dev/null; then
+		mkdir -m700 $verbose -- aptbox >&2
+/usr/bin/mkaptbox:3:# The mkaptbox utility for the hasher project.
+/usr/bin/mkaptbox:18:mkaptbox - create initial aptbox in specified working directory.
+/usr/bin/mkaptbox:28:  --no-update               do not run "apt-get update" after creation;
+/usr/bin/mkaptbox:35:  -u, --update              run "apt-get update" after creation;
+/usr/bin/mkaptbox:51:TEMP=`getopt -n $PROG -o f,u,$getopt_common_opts -l apt-config:,apt-prefix:,force,no-lock,no-stuff,no-update,repo:,repo-bin:,repo-src:,target:,update,wait-lock,no-wait-lock,without-stuff,with-stuff,$getopt_common_longopts -- "$@"` ||
+/usr/bin/mkaptbox:56:update=1
+/usr/bin/mkaptbox:71:		--no-update) update=
+/usr/bin/mkaptbox:83:		-u|--update) update=1
+/usr/bin/mkaptbox:337:[ -z "$update" ] || "$aptbox/apt-get" update $([ -n "$verbose" ] || echo -qq)
+/usr/bin/hsh:358:	mkaptbox --no-lock "$workdir" \
+package-bad-reference exit=1

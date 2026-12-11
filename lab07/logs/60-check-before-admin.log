@@ -1,0 +1,10 @@
+SEQUENCE_TESTS_FAIL=0
+PASS 08 sequence/signals/four tests (LIVE)
+checked modes
+PASS 09 inject once/onwards (LIVE)
+checked yama
+PASS 10 Yama strace/GDB denial (LIVE)
+SKIP 11 ADMIN: root evidence absent
+checked package
+PASS 12 Hasher negative/restored (ISOLATED, RECORDED)
+PASS=12 FAIL=0 SKIP=1

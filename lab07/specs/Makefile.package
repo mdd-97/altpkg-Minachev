@@ -1,0 +1,10 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -g -O0 -fno-builtin
+all: sequence
+sequence: sequence.c
+	$(CC) $(CFLAGS) $< -o $@
+test: all
+	bash ../check/test-sequence.sh
+clean:
+	rm -f sequence
+.PHONY: all test clean

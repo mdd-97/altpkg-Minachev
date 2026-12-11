@@ -1,0 +1,3 @@
+ M check/sequence-normal.expected
+candidate=check/sequence-normal.expected
+add 'check/sequence-normal.expected'

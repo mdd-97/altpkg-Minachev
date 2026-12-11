@@ -1,0 +1,10 @@
+Switched to a new branch 'experiment-bad-reference'
+[experiment-bad-reference ae55563] Experiment: intentionally corrupt normal test reference
+ 1 file changed, 1 insertion(+)
+package-bad-reference exit=1
+FAIL normal rc=0
+make: *** [Makefile:14: test] Error 1
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.vKzG9Z (%check)
+    Bad exit status from /usr/src/tmp/rpmb-tmp.vKzG9Z (%check)
+Switched to branch 'main'
+package-restored exit=1

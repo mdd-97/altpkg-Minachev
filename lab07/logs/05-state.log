@@ -1,0 +1,57 @@
+true stderr/stdout lines:
+  3 /home/user/rdsu-lab07/repo/lab07/logs/task01/true.stderr
+  0 /home/user/rdsu-lab07/repo/lab07/logs/task01/true.stdout
+  3 total
+ls stderr/stdout lines:
+  162 /home/user/rdsu-lab07/repo/lab07/logs/task01/ls.stderr
+   15 /home/user/rdsu-lab07/repo/lab07/logs/task01/ls.stdout
+  177 total
+filter lines (including exit marker):
+full 163
+file 64
+openat 36
+path 2
+success 2
+controlled path/error filter:
+  4 /home/user/rdsu-lab07/repo/lab07/logs/task01/two-paths
+  4 /home/user/rdsu-lab07/repo/lab07/logs/task01/two-paths-success
+  8 total
+top 3 syscalls by calls:
+39 mmap
+35 openat
+23 close
+TASK01_PASS
+  208 17554 /home/user/rdsu-lab07/repo/lab07/logs/task02/no-follow
+  749 66331 /home/user/rdsu-lab07/repo/lab07/logs/task02/follow
+  957 83885 total
+PID-prefixed/total: 749
+749
+successful execve: 9
+1438  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1438  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  rt_sigaction(SIGCHLD, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1439
+package ltrace is not installed
+package glibc-devel-static is not installed
+package moreutils is not installed
+drwxr-xr-x 5 user user 4096 Oct 24 12:20 /home/user/hasher
+drwxr-xr-x 6 user user 4096 Nov 17 15:01 /home/user/hasher-lab02
+drwxr-xr-x 4 user user 4096 Nov 17 15:47 /home/user/hasher-lab02-check
+drwxr-xr-x 6 user user 4096 Nov 17 17:43 /home/user/hasher-lab02-runtime
+drwxr-xr-x 6 user user 4096 Nov 17 16:12 /home/user/hasher-lab02-show
+drwxr-xr-x 6 user user 4096 Nov 24 11:15 /home/user/rdsu-lab05/hasher
+drwxr-xr-x 6 user user 4096 Nov 24 11:43 /home/user/rdsu-lab05/hasher-client
+ls: cannot access '/sys/kernel/debug/tracing/available_tracers': Permission denied
+ls: cannot access '/sys/kernel/tracing/available_tracers': Permission denied
+  -k, --stack-trace[=symbol]
+                 obtain stack trace between each syscall
+  -kk, --stack-trace=source
+                 obtain stack trace and source info between each syscall
+  --stack-trace-frame-limit=limit
+                 obtain no more than this amount of frames
+                 when backtracing a syscall (default 256)
+  -n, --syscall-number
+                 print syscall number
+  -N, --arg-names
+		 print syscall argument names
+  -o FILE, --output=FILE

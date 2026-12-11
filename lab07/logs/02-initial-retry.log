@@ -1,0 +1,36 @@
+normal-overwrite: rc=0 source=0 dest=1 stderr=
+arguments: rc=2 source=1 dest=0 stderr=usage: move SOURCE DEST
+missing: rc=3 source=1 dest=0 stderr=open source: No such file or directory
+source-permission: rc=3 source=1 dest=0 stderr=open source: Permission denied
+dest-permission: rc=4 source=1 dest=0 stderr=open dest: Permission denied
+positions: close-dest=4,close-source=3,read=2,unlink-source=1,write=1
+inject-read: rc=5 source=1 dest=0 stderr=read: Input/output error
+inject-write: rc=6 source=1 dest=0 stderr=write: No space left on device
+inject-close-source: rc=7 source=1 dest=0 stderr=close source: Input/output error
+inject-close-dest: rc=8 source=1 dest=0 stderr=close dest: Input/output error
+inject-unlink: rc=9 source=1 dest=1 stderr=unlink source: Permission denied
+false-eof: rc=5 source=1 dest=0 stderr=short copy: Input/output error
+preload KEEP-source: rc=0 preserved=1
+preload ordinary: rc=0 preserved=0
+---normal rc=0---
+step 0 read=3
+step 1 read=3
+step 2 read=3
+step 3 read=3
+step 4 read=3
+step 5 read=3
+complete
+---read-error rc=20---
+error read: Input/output error
+---signals rc=0---
+step 0 read=3
+SIGUSR1 info
+SIGUSR2 tick
+step 1 read=0
+SIGUSR2 tick
+signal limit
+---handler-error rc=-12---
+error sigaction USR2: Operation not permitted
+step 0 read=3
++++ killed by SIGUSR2 +++
+SEQUENCE_TESTS_FAIL=0

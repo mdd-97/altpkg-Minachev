@@ -1,0 +1,18 @@
+make: Entering directory '/home/user/rdsu-lab07/repo/lab07/sources'
+bash ../check/test-move.sh
+normal-overwrite: rc=0 source=0 dest=1 stderr=
+arguments: rc=2 source=1 dest=0 stderr=usage: move SOURCE DEST
+missing: rc=3 source=1 dest=0 stderr=open source: No such file or directory
+source-permission: rc=3 source=1 dest=0 stderr=open source: Permission denied
+dest-permission: rc=4 source=1 dest=0 stderr=open dest: Permission denied
+positions: close-dest=4,close-source=3,read=2,unlink-source=1,write=1
+inject-read: rc=5 source=1 dest=0 stderr=read: Input/output error
+inject-write: rc=6 source=1 dest=0 stderr=write: No space left on device
+inject-close-source: rc=7 source=1 dest=0 stderr=close source: Input/output error
+inject-close-dest: rc=8 source=1 dest=0 stderr=close dest: Input/output error
+inject-unlink: rc=9 source=1 dest=1 stderr=unlink source: Permission denied
+false-eof: rc=5 source=1 dest=0 stderr=short copy: Input/output error
+preload KEEP-source: rc=0 preserved=1
+preload ordinary: rc=0 preserved=0
+MOVE_ALL_PASS
+make: Leaving directory '/home/user/rdsu-lab07/repo/lab07/sources'

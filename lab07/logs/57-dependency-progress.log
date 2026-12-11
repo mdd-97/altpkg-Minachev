@@ -1,0 +1,14 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+package-no-strace-retry exit=1
+<13>Dec 11 16:29:38 rpmi: util-linux-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 16:29:38 rpmi: libtic6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 16:29:38 rpmi: termutils-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 16:29:38 rpmi: libshell-0.4.13-alt1 sisyphus+340108.100.1.1 1707399175 installed
+<13>Dec 11 16:29:38 rpmi: service-0.5.34-alt1 p11+404496.100.1.1 1767600927 installed
+<13>Dec 11 16:29:38 rpmi: kernel-headers-common-1.2.9-alt1 sisyphus+320648.100.1.1 1684309073 installed
+<13>Dec 11 16:29:39 rpmi: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+2026-12-11T19:29:42+03:00

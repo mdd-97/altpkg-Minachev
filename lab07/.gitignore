@@ -1,0 +1,18 @@
+# Local reports and screenshots stay on the Mac.
+*.docx
+*.pdf
+*.zip
+*.png
+# Executables and shared objects are rebuilt by make.
+sources/move
+sources/random-demo
+sources/levels
+sources/levels-static
+sources/sequence
+sources/calls
+sources/*.so
+sources/*.o
+check/__pycache__/
+env/__pycache__/
+# The stripped ELF is a local tracing artifact, not a text log.
+logs/task02/levels-stripped

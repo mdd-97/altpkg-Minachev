@@ -1,0 +1,55 @@
+Get:102 http://ftp.altlinux.org p11/branch/x86_64/classic glibc-devel 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [2172kB]
+Get:103 http://ftp.altlinux.org p11/branch/x86_64/classic libatomic1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [43.2kB]
+Get:104 http://ftp.altlinux.org p11/branch/x86_64/classic libasan8 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [437kB]
+Get:105 http://ftp.altlinux.org p11/branch/x86_64/classic libtsan2 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [385kB]
+Get:106 http://ftp.altlinux.org p11/branch/x86_64/classic libitm1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [59.8kB]
+Get:107 http://ftp.altlinux.org p11/branch/x86_64/classic libhwasan0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [218kB]
+Get:108 http://ftp.altlinux.org p11/branch/x86_64/classic liblsan0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [212kB]
+Get:109 http://ftp.altlinux.org p11/branch/x86_64/classic libubsan1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [200kB]
+Get:110 http://ftp.altlinux.org p11/branch/x86_64/classic libvtv0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [45.7kB]
+Get:111 http://ftp.altlinux.org p11/branch/x86_64/classic gcc13 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [13.3MB]
+Get:112 http://ftp.altlinux.org p11/branch/x86_64/classic gcc 13-alt1:sisyphus+323337.300.1.1@1687267966 [7138B]
+Get:113 http://ftp.altlinux.org p11/branch/x86_64/classic gettext 0.21-alt2:sisyphus+328153.300.3.1@1693315380 [87.5kB]
+Get:114 http://ftp.altlinux.org p11/branch/x86_64/classic libunistring2 0.9.10-alt1:p11+349006.100.1.2@1716604783 [373kB]
+Get:115 http://ftp.altlinux.org p11/branch/noarch/classic xml-common 0.6.3-alt15:sisyphus+276099.100.1.1@1624817971 [21.4kB]
+Get:116 http://ftp.altlinux.org p11/branch/x86_64/classic libxml2 1:2.12.10-alt3:p11+438062.100.4.1@1793344761 [605kB]
+Get:117 http://ftp.altlinux.org p11/branch/x86_64/classic gettext-tools 0.21-alt2:sisyphus+328153.300.3.1@1693315380 [1668kB]
+Get:118 http://ftp.altlinux.org p11/branch/x86_64/classic libzio 1.06-alt1:p11+349029.100.1.2@1716613752 [15.6kB]
+Get:119 http://ftp.altlinux.org p11/branch/x86_64/classic info-install 7.1-alt1:sisyphus+338907.200.3.1@1706718831 [33.9kB]
+Get:120 http://ftp.altlinux.org p11/branch/x86_64/classic libbeecrypt7 4.2.1-alt8:p11+348779.500.1.1@1716502739 [86.2kB]
+Get:121 http://ftp.altlinux.org p11/branch/x86_64/classic libproc2_1 4.0.7-alt2:p11+438925.200.2.1@1794384209 [61.6kB]
+Get:122 http://ftp.altlinux.org p11/branch/x86_64/classic librpm 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [326kB]
+Get:123 http://ftp.altlinux.org p11/branch/x86_64/classic librpmbuild 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [171kB]
+Get:124 http://ftp.altlinux.org p11/branch/x86_64/classic librpmbuild7 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [147kB]
+Get:125 http://ftp.altlinux.org p11/branch/x86_64/classic libtool-common 0.2.3-alt1:p11+349000.100.1.1@1716588432 [7119B]
+Get:126 http://ftp.altlinux.org p11/branch/x86_64/classic libtool_2.4 2.4.7-alt5:sisyphus+341963.200.3.1@1711659208 [395kB]
+Get:127 http://ftp.altlinux.org p11/branch/noarch/classic libtool 3:2.4.2-alt7@1533461531 [2738B]
+Get:128 http://ftp.altlinux.org p11/branch/x86_64/classic make 2:4.4.0-alt2:p11+349160.100.1.1@1716618644 [497kB]
+Get:129 http://ftp.altlinux.org p11/branch/x86_64/classic patch 2.7.6.0.27.7623-alt1:sisyphus+336930.2300.1.1@1703107341 [101kB]
+Get:130 http://ftp.altlinux.org p11/branch/noarch/classic perl-CPAN-Meta-Requirements 2.143-alt1:sisyphus+323462.100.1.1@1687421801 [15.4kB]
+Get:131 http://ftp.altlinux.org p11/branch/x86_64/classic procps 4.0.7-alt2:p11+438925.200.2.1@1794384209 [292kB]
+Get:132 http://ftp.altlinux.org p11/branch/x86_64/classic rpm-build-file 4.26-alt18:p11+349465.100.1.1@1716791164 [142kB]
+Get:133 http://ftp.altlinux.org p11/branch/noarch/classic rpm-build-perl 0.85-alt6:sisyphus+335974.100.1.1@1701887945 [37.0kB]
+Get:134 http://ftp.altlinux.org p11/branch/noarch/classic rpm-macros-python 0.43.2-alt1:sisyphus+271106.100.1.1@1619868598 [22.3kB]
+Get:135 http://ftp.altlinux.org p11/branch/noarch/classic rpm-macros-python3 0.1.29-alt1:p11+398031.540.1.1@1762796334 [22.0kB]
+Get:136 http://ftp.altlinux.org p11/branch/noarch/classic rpm-macros-systemd 6-alt2:p11+356646.100.26.1@1729360985 [5995B]
+Get:137 http://ftp.altlinux.org p11/branch/x86_64/classic rpmspec 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [94.6kB]
+Get:138 http://ftp.altlinux.org p11/branch/noarch/classic sisyphus_check 0.8.71-alt1:p11+383039.100.3.1@1749570640 [39.1kB]
+Get:139 http://ftp.altlinux.org p11/branch/x86_64/classic time 1:1.7-alt4:p11+349641.100.1.1@1716880527 [16.8kB]
+Get:140 http://ftp.altlinux.org p11/branch/x86_64/classic which 2.20-alt2.qa1:p11+349768.100.1.1@1716936615 [22.1kB]
+Get:141 http://ftp.altlinux.org p11/branch/x86_64/classic rpm-build 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [182kB]
+Failed to fetch http://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64/RPMS.classic/glibc-utils-2.38.0.223.f053ff-alt1.p11.1.x86_64.rpm  Connection failed
+Fetched 73.3MB in 26m32s (46.0kB/s)
+E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+hsh-initroot: Failed to calculate package file list.
+hsh-initroot: Failed to generate build package file list.
+31:<13>Dec 11 13:59:30 rpmi: strace-7.0-alt1 p11+416538.100.1.1 1777310083 installed
+103:FAIL normal rc=0
+111:PASS read-error rc=20
+113:PASS handler-error rc=-12
+114:SEQUENCE_TESTS_FAIL=1
+115:make: *** [Makefile:14: test] Error 1
+117:error: Bad exit status from /usr/src/tmp/rpmb-tmp.vKzG9Z (%check)
+120:RPM build errors:
+121:    Bad exit status from /usr/src/tmp/rpmb-tmp.vKzG9Z (%check)
+main

@@ -1,0 +1,14 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+package-no-strace-retry exit=1
+<13>Dec 11 16:30:56 rpmi: rpm-macros-alternatives-0.5.3-alt1 p11+371884.100.2.1 1738152096 installed
+<13>Dec 11 16:30:56 rpmi: alternatives-0.5.3-alt1 p11+371884.100.2.1 1738152096 installed
+<13>Dec 11 16:30:56 rpmi: ca-certificates-2026.10.22-alt1 p11+438156.200.2.1 1793121994 installed
+<13>Dec 11 16:30:56 rpmi: ca-trust-0.2.0-alt1 sisyphus+344843.100.1.1 1712743326 installed
+<13>Dec 11 16:30:56 rpmi: p11-kit-trust-1:0.26.6-alt1 p11+441813.100.3.1 1796745922 installed
+<13>Dec 11 16:30:56 rpmi: libssl3-3.5.9-alt1 p11+438877.100.4.1 1794987113 installed
+<13>Dec 11 16:30:56 rpmi: python3-3.12.13-alt1 p11+427596.100.2.1 1786178037 installed
+2026-12-11T19:30:58+03:00

@@ -1,0 +1,25 @@
+   2105    2102       08:40 sshd: user@pts/0
+   2106    2105       08:40 -bash
+   6830    6827       01:28 sshd: user@notty
+   6831    6830       01:28 bash /home/user/rdsu-lab07/repo/lab07/env/05-package-negative.sh
+   6842    6831       01:27 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+   6932    6842       01:26 /bin/sh -efu /bin/gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+   6944    6932       01:26 /bin/sh -ef /bin/hsh --lazy --workdir=/home/user/rdsu-lab07/hasher /tmp/.private/user/gear.95cR2D3r/work/pkg.tar
+   7060    6944       01:13 /bin/sh -ef /bin/mkaptbox --no-lock /home/user/rdsu-lab07/hasher
+   7125    7060       01:12 apt-get update -qq
+   7126    7125       01:12 /usr/lib/apt/apt-get update -qq
+   7134    7126       01:11 /usr/lib64/apt/methods/gpg
+   7135    7126       01:11 /usr/lib64/apt/methods/http
+   7137    7126       00:38 /usr/lib64/apt/methods/xz
+   7162    7159       00:00 sshd: user@notty
+   7163    7162       00:00 bash -c test "$(hostname -s)" = rdsu-alt && ps -u user -o pid,ppid,etime,args | tail -18; ls -l /home/user/rdsu-lab07/repo/lab07/logs/package*; tail -10 /home/user/rdsu-lab07/repo/lab07/logs/package-bad-reference.log 2>/dev/null
+   7164    7137       00:00 xz -d
+   7166    7163       00:00 ps -u user -o pid,ppid,etime,args
+   7167    7163       00:00 tail -18
+-rw-r--r-- 1 user user    33 Dec 11 16:53 /home/user/rdsu-lab07/repo/lab07/logs/package-bad-ref-stage-after.log
+-rw-r--r-- 1 user user   112 Dec 11 16:53 /home/user/rdsu-lab07/repo/lab07/logs/package-bad-ref-stage-before.log
+-rw-r--r-- 1 user user     0 Dec 11 16:53 /home/user/rdsu-lab07/repo/lab07/logs/package-bad-reference.log
+-rw-r--r-- 1 user user 25718 Dec 11 16:52 /home/user/rdsu-lab07/repo/lab07/logs/package-build-initial.log
+-rw-r--r-- 1 user user     0 Dec 11 16:53 /home/user/rdsu-lab07/repo/lab07/logs/package-negative-summary.log
+-rw-r--r-- 1 user user   404 Dec 11 16:45 /home/user/rdsu-lab07/repo/lab07/logs/package-stage-after.log
+-rw-r--r-- 1 user user   880 Dec 11 16:45 /home/user/rdsu-lab07/repo/lab07/logs/package-stage-before.log

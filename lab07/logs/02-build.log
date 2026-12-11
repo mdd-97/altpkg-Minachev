@@ -1,0 +1,20 @@
+make: Entering directory '/home/user/rdsu-lab07/repo/lab07/sources'
+gcc -Wall -Wextra -g -O0 -fno-builtin levels.c -o levels
+gcc -Wall -Wextra -g -O0 -fno-builtin sequence.c -o sequence
+sequence.c: In function 'info':
+sequence.c:10:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   10 |  if(write(logfd,t,sizeof t-1)!=sizeof t-1)_exit(21);errno=saved;}
+      |  ^~
+In file included from sequence.c:2:
+sequence.c:10:53: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   10 |  if(write(logfd,t,sizeof t-1)!=sizeof t-1)_exit(21);errno=saved;}
+      |                                                     ^~~~~
+sequence.c: In function 'stop':
+sequence.c:14:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   14 |  if(write(logfd,end,sizeof end-1)!=sizeof end-1)_exit(21);_exit(0);}errno=saved;}
+      |  ^~
+sequence.c:14:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   14 |  if(write(logfd,end,sizeof end-1)!=sizeof end-1)_exit(21);_exit(0);}errno=saved;}
+      |                                                           ^~~~~
+make: 'calls' is up to date.
+make: Leaving directory '/home/user/rdsu-lab07/repo/lab07/sources'

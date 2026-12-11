@@ -1,0 +1,163 @@
+execve("/bin/ls", ["/bin/ls", "sources"], 0x7ffc7b04f288 /* 22 vars */) = 0
+brk(NULL)                               = 0x55fc8af70000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=48123, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 48123, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7fe1fb5fd000
+close(3</etc/ld.so.cache>)              = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/lib64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libtinfo.so.6.5>
+read(3</usr/lib64/libtinfo.so.6.5>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\230;\3\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\250\341\0\0\0\0\0\0\250\341\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\360\0\0\0\0\0\0\0\360\0\0\0\0\0\0\0\360\0\0\0\0\0\0Y$\1\0\0\0\0\0Y$\1\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\310\334\0\0\0\0\0\0\310\334\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\20\375\2\0\0\0\0\0\20\r\3\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libtinfo.so.6.5>, "", {st_mode=S_IFREG|0644, st_size=213720, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe1fb5fb000
+mmap(NULL, 216768, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0) = 0x7fe1fb5c6000
+mmap(0x7fe1fb5d5000, 77824, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0xf000) = 0x7fe1fb5d5000
+mmap(0x7fe1fb5e8000, 57344, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0x22000) = 0x7fe1fb5e8000
+mmap(0x7fe1fb5f6000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0x2f000) = 0x7fe1fb5f6000
+close(3</usr/lib64/libtinfo.so.6.5>)    = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/lib64/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libselinux.so.1>
+read(3</usr/lib64/libselinux.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\240\331\2\0\0\0\0\0\0\0\0\0@\08\0\f\0@\0 \0\37\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\310o\0\0\0\0\0\0\310o\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0p\0\0\0\0\0\0\0p\0\0\0\0\0\0\0p\0\0\0\0\0\0u\337\1\0\0\0\0\0u\337\1\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0P\2\0\0\0\0\0\0P\2\0\0\0\0\0\0P\2\0\0\0\0\0,|\0\0\0\0\0\0,|\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0X\314\2\0\0\0\0\0X\334\2\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libselinux.so.1>, "", {st_mode=S_IFREG|0644, st_size=188832, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 200248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0) = 0x7fe1fb595000
+mmap(0x7fe1fb59c000, 122880, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0x7000) = 0x7fe1fb59c000
+mmap(0x7fe1fb5ba000, 32768, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0x25000) = 0x7fe1fb5ba000
+mmap(0x7fe1fb5c2000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0x2c000) = 0x7fe1fb5c2000
+mmap(0x7fe1fb5c4000, 7736, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe1fb5c4000
+close(3</usr/lib64/libselinux.so.1>)    = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/lib64/libcap.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libcap.so.2.69>
+read(3</usr/lib64/libcap.so.2.69>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\240x\0\0\0\0\0\0@\0\0\0\0\0\0\0\10\264\0\0\0\0\0\0\0\0\0\0@\08\0\r\0@\0\37\0\36\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\330\2\0\0\0\0\0\0\330\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0@\210\0\0\0\0\0\0@\210\0\0\0\0\0\0@\210\0\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\250/\0\0\0\0\0\0\250/\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0000\0\0\0\0\0\0\0000\0\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libcap.so.2.69>, "", {st_mode=S_IFREG|0755, st_size=48072, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 45704, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0) = 0x7fe1fb589000
+mmap(0x7fe1fb58c000, 20480, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0x3000) = 0x7fe1fb58c000
+mmap(0x7fe1fb591000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0x8000) = 0x7fe1fb591000
+mmap(0x7fe1fb593000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0xa000) = 0x7fe1fb593000
+close(3</usr/lib64/libcap.so.2.69>)     = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libc.so.6>
+read(3</usr/lib64/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0@\0\0\0\0\0\0\0(\244\35\0\0\0\0\0\0\0\0\0@\08\0\16\0@\0>\0=\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\300_\32\0\0\0\0\0\300_\32\0\0\0\0\0\300_\32\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\340\\\2\0\0\0\0\0\340\\\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0`\2\0\0\0\0\0\0`\2\0\0\0\0\0"..., 832) = 832
+pread64(3</usr/lib64/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\300_\32\0\0\0\0\0\300_\32\0\0\0\0\0\300_\32\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\340\\\2\0\0\0\0\0\340\\\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0`\2\0\0\0\0\0\0`\2\0\0\0\0\0\0`\2\0\0\0\0\0\375\220\25\0\0\0\0\0\375\220\25\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\30\0\0\0\0\0\0\0\30\0\0\0\0\0\0\0\30\0\0\0\0\0"..., 784, 64) = 784
+newfstatat(3</usr/lib64/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+pread64(3</usr/lib64/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\300_\32\0\0\0\0\0\300_\32\0\0\0\0\0\300_\32\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\340\\\2\0\0\0\0\0\340\\\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0`\2\0\0\0\0\0\0`\2\0\0\0\0\0\0`\2\0\0\0\0\0\375\220\25\0\0\0\0\0\375\220\25\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\30\0\0\0\0\0\0\0\30\0\0\0\0\0\0\0\30\0\0\0\0\0"..., 784, 64) = 784
+mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0) = 0x7fe1fb3a1000
+mmap(0x7fe1fb3c7000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x26000) = 0x7fe1fb3c7000
+mmap(0x7fe1fb521000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x180000) = 0x7fe1fb521000
+mmap(0x7fe1fb576000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x1d4000) = 0x7fe1fb576000
+mmap(0x7fe1fb57c000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe1fb57c000
+close(3</usr/lib64/libc.so.6>)          = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/lib64/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libpcre2-8.so.0.14.0>
+read(3</usr/lib64/libpcre2-8.so.0.14.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\240\203\n\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\210\"\0\0\0\0\0\0\210\"\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0000\0\0\0\0\0\0\0000\0\0\0\0\0\0\0000\0\0\0\0\0\09Z\7\0\0\0\0\09Z\7\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\220\7\0\0\0\0\0\0\220\7\0\0\0\0\0\0\220\7\0\0\0\0\0\304\336\2\0\0\0\0\0\304\336\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0P|\n\0\0\0\0\0P|\n\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libpcre2-8.so.0.14.0>, "", {st_mode=S_IFREG|0644, st_size=690912, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 688888, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0) = 0x7fe1fb2f8000
+mmap(0x7fe1fb2fb000, 483328, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0x3000) = 0x7fe1fb2fb000
+mmap(0x7fe1fb371000, 188416, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0x79000) = 0x7fe1fb371000
+mmap(0x7fe1fb39f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0xa7000) = 0x7fe1fb39f000
+close(3</usr/lib64/libpcre2-8.so.0.14.0>) = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe1fb2f6000
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe1fb2f3000
+arch_prctl(ARCH_SET_FS, 0x7fe1fb2f3800) = 0
+set_tid_address(0x7fe1fb2f3ad0)         = 2274
+set_robust_list(0x7fe1fb2f3ae0, 24)     = 0
+rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 32, 0, 0x53053053) = 0
+mprotect(0x7fe1fb576000, 16384, PROT_READ) = 0
+mprotect(0x7fe1fb39f000, 4096, PROT_READ) = 0
+mprotect(0x7fe1fb593000, 4096, PROT_READ) = 0
+mprotect(0x7fe1fb5c2000, 4096, PROT_READ) = 0
+mprotect(0x7fe1fb5f6000, 16384, PROT_READ) = 0
+mprotect(0x55fc60ff4000, 8192, PROT_READ) = 0
+mprotect(0x7fe1fb641000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x7fe1fb5fd000, 48123)           = 0
+prctl(PR_CAPBSET_READ, CAP_MAC_OVERRIDE) = 1
+prctl(PR_CAPBSET_READ, 0x30 /* CAP_??? */) = -1 EINVAL (Invalid argument)
+prctl(PR_CAPBSET_READ, CAP_CHECKPOINT_RESTORE) = 1
+prctl(PR_CAPBSET_READ, 0x2c /* CAP_??? */) = -1 EINVAL (Invalid argument)
+prctl(PR_CAPBSET_READ, 0x2a /* CAP_??? */) = -1 EINVAL (Invalid argument)
+prctl(PR_CAPBSET_READ, 0x29 /* CAP_??? */) = -1 EINVAL (Invalid argument)
+statfs("/sys/fs/selinux", {f_type=SELINUX_MAGIC, f_bsize=4096, f_blocks=0, f_bfree=0, f_bavail=0, f_files=0, f_ffree=0, f_fsid={val=[0x14, 0]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_NOSUID|ST_NOEXEC|ST_RELATIME}) = 0
+statfs("/sys/fs/selinux", {f_type=SELINUX_MAGIC, f_bsize=4096, f_blocks=0, f_bfree=0, f_bavail=0, f_files=0, f_ffree=0, f_fsid={val=[0x14, 0]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_NOSUID|ST_NOEXEC|ST_RELATIME}) = 0
+getrandom("\xab\x80\x7d\xb7\x75\xbb\xf3\x95", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x55fc8af70000
+brk(0x55fc8af91000)                     = 0x55fc8af91000
+access("/etc/selinux/config", F_OK)     = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>
+newfstatat(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, "", {st_mode=S_IFREG|0644, st_size=258, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 258, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, 0) = 0x7fe1fb608000
+close(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/gconv/gconv-modules.cache>
+newfstatat(3</usr/lib64/gconv/gconv-modules.cache>, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3</usr/lib64/gconv/gconv-modules.cache>, 0) = 0x7fe1fb601000
+close(3</usr/lib64/gconv/gconv-modules.cache>) = 0
+futex(0x7fe1fb57b72c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>
+newfstatat(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, 0) = 0x7fe1fb600000
+close(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TELEPHONE>
+newfstatat(3</usr/lib/locale/C.utf8/LC_TELEPHONE>, "", {st_mode=S_IFREG|0644, st_size=47, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 47, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TELEPHONE>, 0) = 0x7fe1fb5ff000
+close(3</usr/lib/locale/C.utf8/LC_TELEPHONE>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_ADDRESS>
+newfstatat(3</usr/lib/locale/C.utf8/LC_ADDRESS>, "", {st_mode=S_IFREG|0644, st_size=127, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 127, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_ADDRESS>, 0) = 0x7fe1fb5fe000
+close(3</usr/lib/locale/C.utf8/LC_ADDRESS>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NAME>
+newfstatat(3</usr/lib/locale/C.utf8/LC_NAME>, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NAME>, 0) = 0x7fe1fb5fd000
+close(3</usr/lib/locale/C.utf8/LC_NAME>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_PAPER>
+newfstatat(3</usr/lib/locale/C.utf8/LC_PAPER>, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_PAPER>, 0) = 0x7fe1fb2f2000
+close(3</usr/lib/locale/C.utf8/LC_PAPER>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES>
+newfstatat(3</usr/lib/locale/C.utf8/LC_MESSAGES>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+close(3</usr/lib/locale/C.utf8/LC_MESSAGES>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>
+newfstatat(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, "", {st_mode=S_IFREG|0644, st_size=48, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 48, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, 0) = 0x7fe1fb2f1000
+close(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MONETARY>
+newfstatat(3</usr/lib/locale/C.utf8/LC_MONETARY>, "", {st_mode=S_IFREG|0644, st_size=270, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 270, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MONETARY>, 0) = 0x7fe1fb2f0000
+close(3</usr/lib/locale/C.utf8/LC_MONETARY>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_COLLATE>
+newfstatat(3</usr/lib/locale/C.utf8/LC_COLLATE>, "", {st_mode=S_IFREG|0644, st_size=1406, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 1406, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_COLLATE>, 0) = 0x7fe1fb2ef000
+close(3</usr/lib/locale/C.utf8/LC_COLLATE>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TIME>
+newfstatat(3</usr/lib/locale/C.utf8/LC_TIME>, "", {st_mode=S_IFREG|0644, st_size=3360, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 3360, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TIME>, 0) = 0x7fe1fb2ee000
+close(3</usr/lib/locale/C.utf8/LC_TIME>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NUMERIC>
+newfstatat(3</usr/lib/locale/C.utf8/LC_NUMERIC>, "", {st_mode=S_IFREG|0644, st_size=50, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 50, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NUMERIC>, 0) = 0x7fe1fb2ed000
+close(3</usr/lib/locale/C.utf8/LC_NUMERIC>) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_CTYPE>
+newfstatat(3</usr/lib/locale/C.utf8/LC_CTYPE>, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_CTYPE>, 0) = 0x7fe1fb295000
+close(3</usr/lib/locale/C.utf8/LC_CTYPE>) = 0
+ioctl(1</dev/null>, TCGETS, 0x7fff8b5f2e40) = -1 ENOTTY (Inappropriate ioctl for device)
+statx(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "sources", AT_STATX_SYNC_AS_STAT|AT_NO_AUTOMOUNT, STATX_MODE, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+openat(AT_FDCWD</home/user/rdsu-lab07/repo/lab07>, "sources", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</home/user/rdsu-lab07/repo/lab07/sources>
+newfstatat(3</home/user/rdsu-lab07/repo/lab07/sources>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(3</home/user/rdsu-lab07/repo/lab07/sources>, 0x55fc8af78040 /* 17 entries */, 32768) = 552
+getdents64(3</home/user/rdsu-lab07/repo/lab07/sources>, 0x55fc8af78040 /* 0 entries */, 32768) = 0
+close(3</home/user/rdsu-lab07/repo/lab07/sources>) = 0
+newfstatat(1</dev/null>, "", {st_mode=S_IFCHR|0666, st_rdev=makedev(0x1, 0x3), ...}, AT_EMPTY_PATH) = 0
+ioctl(1</dev/null>, TCGETS, 0x7fff8b5f08b0) = -1 ENOTTY (Inappropriate ioctl for device)
+write(1</dev/null>, "Makefile\ncalls\ncalls.c\nfixed-rand.c\nfixed-rand.so\nkeep-unlink.c\nkeep-unlink.so\nlevels\nlevels.c\nmove\nmove.c\nrandom-demo\nrandom-demo.c\nsequence\nsequence.c\n", 153) = 153
+close(1</dev/null>)                     = 0
+close(2<pipe:[13544]>)                  = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

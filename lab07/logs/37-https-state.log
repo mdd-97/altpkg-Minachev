@@ -1,0 +1,20 @@
+xz: (stdin): Unexpected end of input
+xz: (stdin): File format not recognized
+E: Method xz has died unexpectedly!
+E: Sub-process xz received a segmentation fault.
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+2026-12-11T19:01:33+03:00

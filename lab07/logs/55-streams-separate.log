@@ -1,0 +1,25 @@
++ strace /bin/true
+execve("/bin/true", ["/bin/true"], 0x7ffee5719b60 /* 22 vars */) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++
++ rc=0
++ printf 'stdout_redirected_exit=%s\n' 0
+stdout_redirected_exit=0
++ wc -l logs/task01/only-stdout
+0 logs/task01/only-stdout
++ strace /bin/true
++ rc=0
++ printf 'stderr_redirected_exit=%s\n' 0
+stderr_redirected_exit=0
++ wc -l logs/task01/only-stderr
+3 logs/task01/only-stderr
++ cat logs/task01/only-stderr
+execve("/bin/true", ["/bin/true"], 0x7ffe5fd81360 /* 22 vars */) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+package-no-strace-retry exit=1

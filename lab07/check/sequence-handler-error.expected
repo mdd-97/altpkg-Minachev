@@ -1,0 +1,3 @@
+error sigaction USR2: Operation not permitted
+step 0 read=3
++++ killed by SIGUSR2 +++

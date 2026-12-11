@@ -1,0 +1,13 @@
+PASS normal rc=0
+PASS read-error rc=20
+PASS signals rc=0
+PASS handler-error rc=-12
+SEQUENCE_TESTS_FAIL=0
+PASS 08 sequence/signals/four tests (LIVE)
+checked modes
+PASS 09 inject once/onwards (LIVE)
+checked yama
+PASS 10 Yama strace/GDB denial (LIVE)
+SKIP 11 ADMIN: root evidence absent
+SKIP 12 ISOLATED: Hasher evidence absent
+PASS=10 FAIL=0 SKIP=3

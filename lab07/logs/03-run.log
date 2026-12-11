@@ -1,0 +1,123 @@
+true stderr/stdout lines:
+  3 /home/user/rdsu-lab07/repo/lab07/logs/task01/true.stderr
+  0 /home/user/rdsu-lab07/repo/lab07/logs/task01/true.stdout
+  3 total
+ls stderr/stdout lines:
+  162 /home/user/rdsu-lab07/repo/lab07/logs/task01/ls.stderr
+   15 /home/user/rdsu-lab07/repo/lab07/logs/task01/ls.stdout
+  177 total
+filter lines (including exit marker):
+full 163
+file 64
+openat 36
+path 2
+success 2
+controlled path/error filter:
+  4 /home/user/rdsu-lab07/repo/lab07/logs/task01/two-paths
+  4 /home/user/rdsu-lab07/repo/lab07/logs/task01/two-paths-success
+  8 total
+top 3 syscalls by calls:
+39 mmap
+35 openat
+23 close
+TASK01_PASS
+  208 17554 /home/user/rdsu-lab07/repo/lab07/logs/task02/no-follow
+  749 66331 /home/user/rdsu-lab07/repo/lab07/logs/task02/follow
+  957 83885 total
+PID-prefixed/total: 749
+749
+successful execve: 9
+1438  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1438  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  rt_sigaction(SIGCHLD, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1439
+1439  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1439, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1440
+1440  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1440, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1441
+1441  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1441, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1442
+1442  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1442, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1443
+1443  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1443, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1444
+1444  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1444, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1445
+1445  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1445, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1438  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fac4d60ba10) = 1446
+1446  rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, {sa_handler=0x5608abcbc650, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fac4d64ba20}, 8) = 0
+1438  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1446, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+debug frames:
+write(3, "hello", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(demo+0x6b) [0x11e4]
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(main+0x2d) [0x124e]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(_start+0x20) [0x10b0]
++++ exited with 0 +++
+stripped frames:
+write(3, "hello", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x11e4]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x124e]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/rdsu-lab07/repo/lab07/logs/task02/levels-stripped() [0x10b0]
++++ exited with 0 +++
+TASK02_CAPTURED
+/home/user/rdsu-lab07/repo/lab07/logs/task04/symbols-exe:                 U rand@GLIBC_2.2.5
+/home/user/rdsu-lab07/repo/lab07/logs/task04/symbols-exe:                 U srand@GLIBC_2.2.5
+/home/user/rdsu-lab07/repo/lab07/logs/task04/symbols-override:00000000000010f9 T rand
+	linux-vdso.so.1 (0x00007fe8c2ce3000)
+	/home/user/rdsu-lab07/repo/lab07/sources/fixed-rand.so (0x00007fe8c2cd3000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007fe8c2adf000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fe8c2ce5000)
+test 1192944629
+test 1512727140
+test 1208457927
+test 1699118881
+test 1797618412
+test 810087481
+test 976851133
+test 1393484952
+test 42
+test 42
+test 42
+test 42
+      1511:	binding file sources/random-demo [0] to /lib64/libc.so.6 [0]: normal symbol `srand' [GLIBC_2.2.5]
+      1511:	binding file sources/random-demo [0] to /home/user/rdsu-lab07/repo/lab07/sources/fixed-rand.so [0]: normal symbol `rand' [GLIBC_2.2.5]
+TASK04_PASS
+make: Entering directory '/home/user/rdsu-lab07/repo/lab07/sources'
+bash ../check/test-move.sh
+normal-overwrite: rc=0 source=0 dest=1 stderr=
+arguments: rc=2 source=1 dest=0 stderr=usage: move SOURCE DEST
+missing: rc=3 source=1 dest=0 stderr=open source: No such file or directory
+source-permission: rc=3 source=1 dest=0 stderr=open source: Permission denied
+dest-permission: rc=4 source=1 dest=0 stderr=open dest: Permission denied
+positions: close-dest=4,close-source=3,read=2,unlink-source=1,write=1
+inject-read: rc=5 source=1 dest=0 stderr=read: Input/output error
+inject-write: rc=6 source=1 dest=0 stderr=write: No space left on device
+inject-close-source: rc=7 source=1 dest=0 stderr=close source: Input/output error
+inject-close-dest: rc=8 source=1 dest=0 stderr=close dest: Input/output error
+inject-unlink: rc=9 source=1 dest=1 stderr=unlink source: Permission denied
+false-eof: rc=5 source=1 dest=0 stderr=short copy: Input/output error
+preload KEEP-source: rc=0 preserved=1
+preload ordinary: rc=0 preserved=0
+MOVE_ALL_PASS
+bash ../check/test-sequence.sh
+PASS normal rc=0
+PASS read-error rc=20
+PASS signals rc=0
+PASS handler-error rc=-12
+SEQUENCE_TESTS_FAIL=0
+make: Leaving directory '/home/user/rdsu-lab07/repo/lab07/sources'
+damaged_exit=2
+restored_exit=0

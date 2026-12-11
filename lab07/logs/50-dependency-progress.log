@@ -1,0 +1,6 @@
+127.0.0.1 - - [11/Dec/2026 19:21:18] "GET /pub/distributions/ALTLinux/p11/branch/x86_64/base/release.classic HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 19:21:18] "GET /pub/distributions/ALTLinux/p11/branch/noarch/base/pkglist.classic.xz HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 19:21:19] "GET /pub/distributions/ALTLinux/p11/branch/noarch/base/release.classic HTTP/1.1" 200 -
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        32G   22G  7.9G  74% /
+2026-12-11T19:21:49+03:00

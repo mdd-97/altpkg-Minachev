@@ -1,0 +1,3 @@
+execve("/bin/true", ["/bin/true"], ["PATH=/usr/bin:/bin", "LC_ALL=C", "LAB07_MARKER=visible-environment"]) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

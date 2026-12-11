@@ -1,0 +1,5 @@
+rdsu-alt
+2026-12-11T19:44:31+03:00
+blk function_graph function nop
+kernel.yama.ptrace_scope = 1
+ROOT_TRACERS_PASS

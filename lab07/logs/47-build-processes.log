@@ -1,0 +1,11 @@
+user       10856   10849       05:57 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --apt-config=/home/user/rdsu-lab07/apt/apt-proxy.conf --lazy --workdir=/home/user/rdsu-lab07/hasher
+user       10947   10856       05:56 /bin/sh -efu /bin/gear-command-hasher hsh --apt-config=/home/user/rdsu-lab07/apt/apt-proxy.conf --lazy --workdir=/home/user/rdsu-lab07/hasher
+user       10959   10947       05:56 /bin/sh -ef /bin/hsh --apt-config=/home/user/rdsu-lab07/apt/apt-proxy.conf --lazy --workdir=/home/user/rdsu-lab07/hasher /tmp/.private/user/gear.2LTjkOvV/work/pkg.tar
+user       14097   10959       00:36 /bin/sh -ef /bin/hsh-rebuild --no-lock /home/user/rdsu-lab07/hasher --no-sisyphus-check=gpg,packager,changelog -- /tmp/.private/user/gear.2LTjkOvV/work/pkg.tar
+user_b     14823   14819       00:02 time rpmbuild --rebuild --target=x86_64 rdsu-trace-1.0-alt1.src.rpm
+user_b     14827   14823       00:02 rpmbuild --rebuild --target=x86_64 rdsu-trace-1.0-alt1.src.rpm
+user       14896   14895       00:00 bash -c test "$(hostname -s)" = rdsu-alt && ps -eo user,pid,ppid,etime,args | grep -E "hsh|rpmbuild|apt-get|rpmi|strace|rpm --|cache.*tar|zstd" | tail -22; git -C /home/user/rdsu-lab07/repo diff --stat -- lab02 lab03 lab04 lab05 lab06; tail -7 /home/user/rdsu-lab07/repo/lab07/logs/package-negative-summary.log
+user       14911   14896       00:00 grep -E hsh|rpmbuild|apt-get|rpmi|strace|rpm --|cache.*tar|zstd
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100

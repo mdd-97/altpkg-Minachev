@@ -1,0 +1,15 @@
+bash -n check/check-lab07.sh: OK
+bash -n check/test-move.sh: OK
+bash -n check/test-sequence.sh: OK
+bash -n env/01-prepare.sh: OK
+bash -n env/02-run.sh: OK
+bash -n env/03-run.sh: OK
+bash -n env/04-package-prepare.sh: OK
+bash -n env/05-package-negative.sh: OK
+bash -n env/06-user-tools.sh: OK
+bash -n env/root-prepare.sh: OK
+bash -n env/task01.sh: OK
+bash -n env/task02.sh: OK
+bash -n env/task03.sh: OK
+bash -n env/task04.sh: OK
+SYNTAX_PASS

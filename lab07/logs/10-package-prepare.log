@@ -1,0 +1,36 @@
+Initialized empty Git repository in /home/user/rdsu-lab07/package/.git/
+[main (root-commit) 764583b] Add file sequence program and four strace build checks
+ 17 files changed, 207 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100644 .gitignore
+ create mode 100644 check/sequence-handler-error.expected
+ create mode 100644 check/sequence-normal.expected
+ create mode 100644 check/sequence-read-error.expected
+ create mode 100644 check/sequence-signals.expected
+ create mode 100644 check/test-sequence.py
+ create mode 100644 check/test-sequence.sh
+ create mode 100644 rdsu-trace.spec
+ create mode 100644 sources/Makefile
+ create mode 100644 sources/calls.c
+ create mode 100644 sources/fixed-rand.c
+ create mode 100644 sources/keep-unlink.c
+ create mode 100644 sources/levels.c
+ create mode 100644 sources/move.c
+ create mode 100644 sources/random-demo.c
+ create mode 100644 sources/sequence.c
+764583b Add file sequence program and four strace build checks
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.mFzD9o
+Creating rdsu-trace-debuginfo package
+Processing files: rdsu-trace-debuginfo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.9oaB2o
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.hunUB9
+find-requires: running scripts (debuginfo)
+Requires: rdsu-trace = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6)
+Wrote: /usr/src/RPM/SRPMS/rdsu-trace-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/rdsu-trace-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/rdsu-trace-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)
+8.65user 7.90system 0:14.23elapsed 116%CPU (0avgtext+0avgdata 24192maxresident)k
+0inputs+1888outputs (11major+193853minor)pagefaults 0swaps

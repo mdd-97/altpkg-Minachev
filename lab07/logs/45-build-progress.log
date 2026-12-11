@@ -1,0 +1,11 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+<86>Dec 11 16:06:49 groupadd[13890]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 16:06:49 groupadd[13890]: new group: name=rooter, GID=1001
+<86>Dec 11 16:06:49 useradd[13896]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 16:06:49 groupadd[13905]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 11 16:06:49 groupadd[13905]: group added to /etc/gshadow: name=builder
+<86>Dec 11 16:06:49 groupadd[13905]: new group: name=builder, GID=1002
+<86>Dec 11 16:06:49 useradd[13911]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+2026-12-11T19:07:42+03:00

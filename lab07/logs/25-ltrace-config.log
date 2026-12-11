@@ -1,0 +1,32 @@
+/usr/bin/ltrace
+/usr/share/doc/ltrace-0.7.91.0.198.git82c6640
+/usr/share/doc/ltrace-0.7.91.0.198.git82c6640/COPYING
+/usr/share/doc/ltrace-0.7.91.0.198.git82c6640/CREDITS
+/usr/share/doc/ltrace-0.7.91.0.198.git82c6640/README
+/usr/share/doc/ltrace-0.7.91.0.198.git82c6640/TODO
+/usr/share/ltrace
+/usr/share/ltrace/libacl.so.conf
+/usr/share/ltrace/libc.so-types.conf
+/usr/share/ltrace/libc.so.conf
+/usr/share/ltrace/libm.so.conf
+/usr/share/ltrace/libpthread.so-types.conf
+/usr/share/ltrace/libpthread.so.conf
+/usr/share/ltrace/syscalls.conf
+/usr/share/man/man1/ltrace.1.xz
+/usr/share/man/man5/ltrace.conf.5.xz
+/home/user/rdsu-lab07/tools/usr/share/man/man5/ltrace.conf.5.xz
+/home/user/rdsu-lab07/tools/usr/share/ltrace/libacl.so.conf
+/home/user/rdsu-lab07/tools/usr/share/ltrace/syscalls.conf
+/home/user/rdsu-lab07/tools/usr/share/ltrace/libc.so.conf
+/home/user/rdsu-lab07/tools/usr/share/ltrace/libpthread.so-types.conf
+/home/user/rdsu-lab07/tools/usr/share/ltrace/libpthread.so.conf
+/home/user/rdsu-lab07/tools/usr/share/ltrace/libm.so.conf
+/home/user/rdsu-lab07/tools/usr/share/ltrace/libc.so-types.conf
+/home/user/rdsu-lab07/tools/usr/lib64/libc.a
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+close(3)                                = 0
+openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+close(3)                                = 0
+openat(AT_FDCWD, "/dev/null", O_WRONLY) = 3
+write(3, "hello", 5)                    = 5
+close(3)                                = 0

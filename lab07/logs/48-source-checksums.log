@@ -1,0 +1,13 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+find-requires: running scripts (debuginfo)
+Requires: rdsu-trace = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6)
+Wrote: /usr/src/RPM/SRPMS/rdsu-trace-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/rdsu-trace-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/rdsu-trace-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)
+8.35user 8.06system 0:14.49elapsed 113%CPU (0avgtext+0avgdata 23820maxresident)k
+0inputs+1888outputs (4major+193640minor)pagefaults 0swaps
+2026-12-11T19:20:24+03:00

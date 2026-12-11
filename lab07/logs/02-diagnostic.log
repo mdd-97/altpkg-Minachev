@@ -1,0 +1,27 @@
+   21 |   if(close(fd)<0)return fail("close");if(dprintf(logfd,"step %d read=%ld\n",i,(long)n)<0)return 22;
+      |                                       ^~
+sequence.c:23:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   23 |  if(dprintf(logfd,"complete\n")<0)return 22;if(close(logfd)<0)return 23;return 0;
+      |  ^~
+sequence.c:23:45: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   23 |  if(dprintf(logfd,"complete\n")<0)return 22;if(close(logfd)<0)return 23;return 0;
+      |                                             ^~
+gcc -Wall -Wextra -g -O0 -fno-builtin -shared -fPIC fixed-rand.c -o fixed-rand.so -ldl
+gcc -Wall -Wextra -g -O0 -fno-builtin -shared -fPIC keep-unlink.c -o keep-unlink.so -ldl
+gcc -Wall -Wextra -g -O0 -fno-builtin calls.c -o calls
+make: Leaving directory '/home/user/rdsu-lab07/repo/lab07/sources'
+Traceback (most recent call last):
+  File "/home/user/rdsu-lab07/repo/lab07/check/test-move.py", line 24, in <module>
+    reset();(p/'source').chmod(0);r=run([exe,'source','dest']);record('source-permission',r,3,True,False,'open source: Permission denied')
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/rdsu-lab07/repo/lab07/check/test-move.py", line 18, in record
+    if src:assert (p/'source').read_bytes()==payload
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/tmp/.private/user/move-test-9p1s9hn3/source'
+cat: logs/sequence-initial.log: No such file or directory

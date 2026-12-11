@@ -1,0 +1,8 @@
+A	README.md
+M	sources/Makefile
+D	sources/calls.c
+D	sources/fixed-rand.c
+D	sources/keep-unlink.c
+D	sources/levels.c
+D	sources/move.c
+D	sources/random-demo.c

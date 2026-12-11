@@ -1,0 +1,8 @@
+FINAL_PACKAGE_PASS
+PASS normal rc=0
+PASS read-error rc=20
+PASS signals rc=0
+PASS handler-error rc=-12
+SEQUENCE_TESTS_FAIL=0
+d59d00d Keep standalone package focused on sequence and its four tests
+2026-12-11T19:38:03+03:00

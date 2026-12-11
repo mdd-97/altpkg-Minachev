@@ -1,0 +1,16 @@
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/usr': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/boot': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/selinux': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/root': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/opt': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/media': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/home': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/sys': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/proc': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/mnt': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/tmp': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/srv': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/run': Permission denied
+du: cannot read directory '/home/user/rdsu-lab07/hasher/chroot/etc': Permission denied
+945M	/home/user/rdsu-lab07/hasher
+2026-12-11T16:58:46+03:00

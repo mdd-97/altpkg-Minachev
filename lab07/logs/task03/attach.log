@@ -1,0 +1,7 @@
+1
+    PID    PPID USER     COMMAND
+   1813       1 user     sleep
+strace: attach: ptrace(PTRACE_SEIZE, 1813): Operation not permitted
+strace_exit=1
+ptrace: Operation not permitted.
+gdb_exit=1

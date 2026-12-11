@@ -1,0 +1,2 @@
+Couldn't find .dynsym or .dynstr in "/proc/8551/exe"
+ltrace_exit=1

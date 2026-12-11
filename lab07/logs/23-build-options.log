@@ -1,0 +1,26 @@
+  or:  hsh [options] --cleanup-only [<path-to-workdir>]
+  or:  hsh [options] --cleanup-only --workdir=DIR
+  or:  hsh [options] --printenv-only [<path-to-workdir>]
+--
+  --apt-config=FILE                 path to custom apt.conf file;
+  --apt-prefix=DIR                  path to apt directory prefix (e.g. /usr);
+  --build-args=ARGS                 a deprecated synonym for --rpmbuild-args;
+--
+  --cleanup-only                    do not build at all, just cleanup workdir;
+  --eager-cleanup                   cleanup build environment after each
+                                    successful build;
+  --lazy-cleanup                    cleanup build environment before each
+                                    new build;
+--
+  --cache-compress=FILE             alternative cache compress executable;
+  --cache-dir=DIR                   alternative cache directory;
+  --no-cache                        do not use initroot cache;
+  --no-contents-indices             do not use content indices;
+--
+  --img-apt-config                  path to a custom apt.conf file used for image building;
+  --without-stuff                   do not use built packages;
+      06:05 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+      00:03 apt-get -q -y -o RPM::PM=external -o Dir::Bin::rpm=hsh-rpmi-print-files install -- gcc make python3 strace
+      00:03 /usr/lib/apt/apt-get -q -y -o RPM::PM=external -o Dir::Bin::rpm=hsh-rpmi-print-files install -- gcc make python3 strace
+      00:00 bash -c test "$(hostname -s)" = rdsu-alt && hsh --help | grep -E -A1 "apt|cache|update|cleanup|lazy"; tail -10 /home/user/rdsu-lab07/repo/lab07/logs/package-negative-summary.log; ps -u user -o etime,args | grep -E "apt-get|xz -d|gear --command" | head -8
+      00:00 grep -E apt-get|xz -d|gear --command

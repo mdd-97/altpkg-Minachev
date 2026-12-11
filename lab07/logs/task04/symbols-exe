@@ -1,0 +1,10 @@
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 w __cxa_finalize@GLIBC_2.2.5
+                 w __gmon_start__
+                 U __libc_start_main@GLIBC_2.34
+                 U getpid@GLIBC_2.2.5
+                 U printf@GLIBC_2.2.5
+                 U rand@GLIBC_2.2.5
+                 U srand@GLIBC_2.2.5
+                 U time@GLIBC_2.2.5

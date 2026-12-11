@@ -1,0 +1,10 @@
+Cloning into '/home/user/rdsu-lab07/repo'...
+8899bd5 lab06: implement VGA console and live boot checks
+6d6146b6d546fdc00495284c1c2a07832e7949b2 refs/tags/lab01
+6955c6dfcc0b70bea054293e4e6f9b17f845acb8 refs/tags/lab01-start
+05d39cc22e54ce6844a25dd7a58989367f20819e refs/tags/lab02
+b2f22f7125bd362d83e052b3897e97c653559986 refs/tags/lab03
+b410ab317185d394f23341ba4b62ca7089a7a34a refs/tags/lab03-fix
+f5e10837b8fb5f021491f069feedf4f595d45835 refs/tags/lab04
+dd045c15e4f032a10538a0a007bf097d80f9bf0c refs/tags/lab05
+afa0f9fdb3a4ae8f76f0add09d7100666f8f2690 refs/tags/lab06

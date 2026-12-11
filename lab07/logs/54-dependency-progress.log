@@ -1,0 +1,14 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+package-no-strace-retry exit=1
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.9uSEoR (%check)
+Command exited with non-zero status 1
+5.60user 3.83system 0:05.71elapsed 165%CPU (0avgtext+0avgdata 24168maxresident)k
+0inputs+1072outputs (13major+91221minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.
+2026-12-11T19:26:18+03:00

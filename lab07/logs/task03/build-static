@@ -1,0 +1,3 @@
+make: Entering directory '/home/user/rdsu-lab07/repo/lab07/sources'
+gcc -Wall -Wextra -g -O0 -fno-builtin -L/home/user/rdsu-lab07/tools/usr/lib64 -static levels.c -o levels-static
+make: Leaving directory '/home/user/rdsu-lab07/repo/lab07/sources'

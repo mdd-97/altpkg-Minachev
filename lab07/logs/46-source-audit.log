@@ -1,0 +1,8 @@
+final compiler warnings=0
+source read calls=10
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+      05:41 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --apt-config=/home/user/rdsu-lab07/apt/apt-proxy.conf --lazy --workdir=/home/user/rdsu-lab07/hasher
+      00:00 bash -c test "$(hostname -s)" = rdsu-alt && cd /home/user/rdsu-lab07/repo/lab07; printf "final compiler warnings="; grep -c warning: logs/05-final-build-suites.log || :; printf "source read calls="; grep -c "^read(" logs/task06/move-baseline.strace; git diff --stat -- lab02 lab03 lab04 lab05 lab06; tail -7 logs/package-negative-summary.log; ps -u user -o etime,args | grep -E "apt-get.*install|gear --command" | head -5
+      00:00 grep -E apt-get.*install|gear --command

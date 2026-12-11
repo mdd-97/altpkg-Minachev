@@ -1,0 +1,43 @@
+PASS 00 build (LIVE)
+checked streams
+PASS 01 syscall tracing (LIVE)
+checked filters
+PASS 02 filters and fd paths (LIVE)
+checked children
+PASS 03 children/PID/execve (LIVE)
+checked stack
+PASS 04 debug/stripped stack (LIVE)
+checked levels
+PASS 05 library/static levels (LIVE)
+checked preload
+PASS 06 preload rand (LIVE)
+normal-overwrite: rc=0 source=0 dest=1 stderr=
+arguments: rc=2 source=1 dest=0 stderr=usage: move SOURCE DEST
+missing: rc=3 source=1 dest=0 stderr=open source: No such file or directory
+source-permission: rc=3 source=1 dest=0 stderr=open source: Permission denied
+dest-permission: rc=4 source=1 dest=0 stderr=open dest: Permission denied
+positions: close-dest=4,close-source=3,read=2,unlink-source=1,write=1
+inject-read: rc=5 source=1 dest=0 stderr=read: Input/output error
+inject-write: rc=6 source=1 dest=0 stderr=write: No space left on device
+inject-close-source: rc=7 source=1 dest=0 stderr=close source: Input/output error
+inject-close-dest: rc=8 source=1 dest=0 stderr=close dest: Input/output error
+inject-unlink: rc=9 source=1 dest=0 stderr=unlink source: Permission denied
+false-eof: rc=5 source=1 dest=0 stderr=short copy: Input/output error
+preload KEEP-source: rc=0 preserved=1
+preload ordinary: rc=0 preserved=0
+MOVE_ALL_PASS
+PASS 07 move/file states/injection/unlink (LIVE)
+PASS normal rc=0
+PASS read-error rc=20
+PASS signals rc=0
+PASS handler-error rc=-12
+SEQUENCE_TESTS_FAIL=0
+PASS 08 sequence/signals/four tests (LIVE)
+checked modes
+PASS 09 inject once/onwards (LIVE)
+checked yama
+PASS 10 Yama strace/GDB denial (LIVE)
+PASS 11 ftrace resources (ADMIN, RECORDED)
+checked package
+PASS 12 Hasher negative/restored (ISOLATED, RECORDED)
+PASS=13 FAIL=0 SKIP=0

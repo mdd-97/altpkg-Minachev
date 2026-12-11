@@ -1,0 +1,18 @@
+ M sources/Makefile
+?? README.md
+sources/calls.c
+sources/fixed-rand.c
+sources/keep-unlink.c
+sources/levels.c
+sources/move.c
+sources/random-demo.c
+sources/Makefile
+README.md
+rm 'sources/calls.c'
+rm 'sources/fixed-rand.c'
+rm 'sources/keep-unlink.c'
+rm 'sources/levels.c'
+rm 'sources/move.c'
+rm 'sources/random-demo.c'
+add 'sources/Makefile'
+add 'README.md'

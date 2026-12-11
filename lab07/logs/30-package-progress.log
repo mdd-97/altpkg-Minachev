@@ -1,0 +1,7 @@
+package-bad-reference exit=1
+write(3, "hello", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450] ../sysdeps/unix/sysv/linux/write.c:26
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(demo+0x6b) [0x11e4] /home/user/rdsu-lab07/repo/lab07/sources/levels.c:8
+ > /home/user/rdsu-lab07/repo/lab07/sources/levels(main+0x2d) [0x124e] /home/user/rdsu-lab07/repo/lab07/sources/levels.c:12
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b] ../sysdeps/nptl/libc_start_call_main.h:58
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44] ../csu/libc-start.c:360

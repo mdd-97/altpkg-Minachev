@@ -1,0 +1,5 @@
+Switched to a new branch 'experiment-no-strace'
+[experiment-no-strace 63acf08] Experiment: remove strace build dependency
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+/bin/hsh-sh-functions: line 281: cd: /home/user/rdsu-lab07/hasher-no-strace: No such file or directory
+Switched to branch 'main'

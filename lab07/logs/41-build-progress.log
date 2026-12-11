@@ -1,0 +1,8 @@
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+127.0.0.1 - - [11/Dec/2026 19:04:43] "GET /pub/distributions/ALTLinux/p11/branch/x86_64/RPMS.classic/coreutils-9.4.0.75.7f2c97-alt1.x86_64.rpm HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 19:04:43] "GET /pub/distributions/ALTLinux/p11/branch/x86_64/RPMS.classic/getopt-2.39.2-alt2.x86_64.rpm HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 19:04:43] "GET /pub/distributions/ALTLinux/p11/branch/x86_64/RPMS.classic/fakeroot-1.29-alt3.x86_64.rpm HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 19:04:44] "GET /pub/distributions/ALTLinux/p11/branch/x86_64/RPMS.classic/findutils-4.9.0.0.9.e5c6-alt1.x86_64.rpm HTTP/1.1" 200 -
+2026-12-11T19:04:44+03:00

@@ -1,0 +1,26 @@
+1449  execve("/bin/sh", ["/bin/sh", "-c", "for i in 1 2 3 4; do /bin/ls sou"...], 0x7ffe28dcd740 /* 22 vars */) = 0
+1450  execve("/bin/ls", ["/bin/ls", "sources"], 0x560ac654bf80 /* 22 vars */) = 0
+1450  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1450, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1451  execve("/bin/true", ["/bin/true"], 0x560ac654ca40 /* 22 vars */) = 0
+1451  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1451, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1452  execve("/bin/ls", ["/bin/ls", "sources"], 0x560ac654ca40 /* 22 vars */) = 0
+1452  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1452, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1453  execve("/bin/true", ["/bin/true"], 0x560ac654ca40 /* 22 vars */) = 0
+1453  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1453, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1454  execve("/bin/ls", ["/bin/ls", "sources"], 0x560ac654ca40 /* 22 vars */) = 0
+1454  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1454, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1455  execve("/bin/true", ["/bin/true"], 0x560ac654ca40 /* 22 vars */) = 0
+1455  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1455, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1456  execve("/bin/ls", ["/bin/ls", "sources"], 0x560ac654ca40 /* 22 vars */) = 0
+1456  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1456, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1457  execve("/bin/true", ["/bin/true"], 0x560ac654ca40 /* 22 vars */) = 0
+1457  +++ exited with 0 +++
+1449  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1457, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1449  +++ exited with 0 +++

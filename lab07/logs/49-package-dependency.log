@@ -1,0 +1,11 @@
+Switched to branch 'experiment-no-strace'
+FileNotFoundError: [Errno 2] No such file or directory: 'strace'
+Switched to branch 'main'
+package-bad-reference exit=1
+package-restored exit=1
+package-restored-https exit=100
+package-restored exit=0 (curl transport retry)
+package-no-strace exit=1
+package-no-strace-retry exit=1
+package-dependency-restored exit=0
+PACKAGE_NEGATIVE_PASS

@@ -1,0 +1,6 @@
+package-bad-reference exit=1
+      01:13 /bin/sh -efu /bin/gear --command -- gear-command-hasher hsh --lazy --workdir=/home/user/rdsu-lab07/hasher
+      00:58 apt-get update -qq
+      00:58 /usr/lib/apt/apt-get update -qq
+      00:00 bash -c test "$(hostname -s)" = rdsu-alt && tail -12 /home/user/rdsu-lab07/repo/lab07/logs/package-negative-summary.log; ps -u user -o etime,args | grep -E "gear --command|apt-get.*update|apt-get.*install" | head -8
+      00:00 grep -E gear --command|apt-get.*update|apt-get.*install
