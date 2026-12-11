@@ -1,0 +1,4 @@
+Script started on 2026-12-11 21:19:14+03:00 [COMMAND="hsh-run /home/user/rdsu-lab08/hasher -- /usr/bin/keyscan" TERM="xterm" TTY="/dev/pts/2" COLUMNS="100" LINES="24"]
+keyscan: stdin is not a terminal
+
+Script done on 2026-12-11 21:19:15+03:00 [COMMAND_EXIT_CODE="2"]

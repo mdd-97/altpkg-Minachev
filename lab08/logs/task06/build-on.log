@@ -1,0 +1,6 @@
+make  all-am
+make[1]: Entering directory '/home/user/rdsu-lab08/work/rhash-on'
+gcc -DHAVE_CONFIG_H -I. -I/home/user/rdsu-lab08/repo/lab08/rhasher   -I/home/user/rdsu-lab08/tools/usr/include -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -Wall -Wextra -Werror -g -g -O2 -MT rhasher.o -MD -MP -MF .deps/rhasher.Tpo -c -o rhasher.o /home/user/rdsu-lab08/repo/lab08/rhasher/rhasher.c
+mv -f .deps/rhasher.Tpo .deps/rhasher.Po
+gcc -Wall -Wextra -Werror -g -g -O2  -L/home/user/rdsu-lab08/tools/usr/lib64 -Wl,-rpath,/home/user/rdsu-lab08/tools/usr/lib64 -o rhasher rhasher.o  -lreadline -lrhash 
+make[1]: Leaving directory '/home/user/rdsu-lab08/work/rhash-on'

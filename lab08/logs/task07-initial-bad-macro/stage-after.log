@@ -1,0 +1,8 @@
+A	.gear/rules
+A	.gitignore
+A	Makefile.am
+A	configure.ac
+A	keyscan.c
+A	notty.expected
+A	rdsu-keyscan.spec
+A	test-notty.sh

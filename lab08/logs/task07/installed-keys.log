@@ -1,0 +1,2 @@
+installed-on.typescript: ['code=265 name=KEY_F(1)']
+installed-off.typescript: ['code=27 name=^[']

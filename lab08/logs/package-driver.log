@@ -1,0 +1,37 @@
++ cp /home/user/rdsu-lab08/repo/lab08/keyscan/keyscan.c /home/user/rdsu-lab08/repo/lab08/keyscan/configure.ac /home/user/rdsu-lab08/repo/lab08/keyscan/Makefile.am /home/user/rdsu-lab08/repo/lab08/keyscan/test-notty.sh /home/user/rdsu-lab08/repo/lab08/keyscan/notty.expected /home/user/rdsu-lab08/package/
++ cp /home/user/rdsu-lab08/repo/lab08/specs/rdsu-keyscan.spec /home/user/rdsu-lab08/package/
++ cp /home/user/rdsu-lab08/repo/lab08/specs/rules /home/user/rdsu-lab08/package/.gear/
++ cp /home/user/rdsu-lab08/repo/lab08/.gitignore /home/user/rdsu-lab08/package/.gitignore
++ printf '\n/keyscan\n'
++ cd /home/user/rdsu-lab08/package
++ git -c init.defaultBranch=main init
+Initialized empty Git repository in /home/user/rdsu-lab08/package/.git/
++ git config user.name 'Damir Minachev'
++ git config user.email mdd97@yandex.ru
++ paths=(.gitignore .gear/rules keyscan.c configure.ac Makefile.am test-notty.sh notty.expected rdsu-keyscan.spec)
++ git status --short
++ printf 'CANDIDATE %s\n' .gitignore .gear/rules keyscan.c configure.ac Makefile.am test-notty.sh notty.expected rdsu-keyscan.spec
++ git add --dry-run -- .gitignore .gear/rules keyscan.c configure.ac Makefile.am test-notty.sh notty.expected rdsu-keyscan.spec
++ git add -- .gitignore .gear/rules keyscan.c configure.ac Makefile.am test-notty.sh notty.expected rdsu-keyscan.spec
++ git diff --cached --name-status
++ git commit -m 'Add configurable keyscan with Autotools and RPM check'
+[main (root-commit) 009ff8a] Add configurable keyscan with Autotools and RPM check
+ 8 files changed, 152 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100644 .gitignore
+ create mode 100644 Makefile.am
+ create mode 100644 configure.ac
+ create mode 100644 keyscan.c
+ create mode 100644 notty.expected
+ create mode 100644 rdsu-keyscan.spec
+ create mode 100755 test-notty.sh
++ sha256sum rdsu-keyscan.spec
++ gear-hsh --apt-config=/home/user/rdsu-lab08/apt/apt.conf --lazy --workdir=/home/user/rdsu-lab08/hasher
++ cp /home/user/rdsu-lab08/hasher/repo/x86_64/RPMS.hasher/rdsu-keyscan-1.0-alt1.x86_64.rpm /home/user/rdsu-lab08/rpm-on/
++ gear-hsh --apt-config=/home/user/rdsu-lab08/apt/apt.conf --lazy --workdir=/home/user/rdsu-lab08/hasher '--rpmbuild-args=--disable keypad'
++ cp /home/user/rdsu-lab08/hasher/repo/x86_64/RPMS.hasher/rdsu-keyscan-1.0-alt1.x86_64.rpm /home/user/rdsu-lab08/rpm-off/
++ sha256sum rdsu-keyscan.spec
++ diff -u /home/user/rdsu-lab08/repo/lab08/logs/task07/spec-before.sha256 /home/user/rdsu-lab08/repo/lab08/logs/task07/spec-after.sha256
++ for mode in on off
++ hsh-install /home/user/rdsu-lab08/hasher /home/user/rdsu-lab08/rpm-on/rdsu-keyscan-1.0-alt1.x86_64.rpm
+Stopping superseded bad-macro driver pid=43641 after both builds

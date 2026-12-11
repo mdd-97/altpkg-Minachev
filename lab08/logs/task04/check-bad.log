@@ -1,0 +1,23 @@
+make  check-TESTS
+make[1]: Entering directory '/home/user/rdsu-lab08/repo/lab08/keyscan'
+make[2]: Entering directory '/home/user/rdsu-lab08/repo/lab08/keyscan'
+FAIL: test-notty.sh
+============================================================================
+Testsuite summary for rdsu-keyscan-Minachev 1.0
+============================================================================
+# TOTAL: 1
+# PASS:  0
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  1
+# XPASS: 0
+# ERROR: 0
+============================================================================
+See ./test-suite.log
+Please report to https://github.com/mdd-97/altpkg-Minachev/issues
+============================================================================
+make[2]: *** [Makefile:685: test-suite.log] Error 1
+make[2]: Leaving directory '/home/user/rdsu-lab08/repo/lab08/keyscan'
+make[1]: *** [Makefile:793: check-TESTS] Error 2
+make[1]: Leaving directory '/home/user/rdsu-lab08/repo/lab08/keyscan'
+make: *** [Makefile:1004: check-am] Error 2

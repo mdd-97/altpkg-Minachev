@@ -1,0 +1,24 @@
+=================================================
+   rdsu-keyscan-Minachev 1.0: ./test-suite.log
+=================================================
+
+# TOTAL: 1
+# PASS:  0
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  1
+# XPASS: 0
+# ERROR: 0
+
+.. contents:: :depth: 2
+
+FAIL: test-notty.sh
+===================
+
+--- ./notty.expected	2026-12-11 20:46:01.792465918 +0300
++++ notty.actual	2026-12-11 20:46:02.063464044 +0300
+@@ -1 +1 @@
+-wrong expected message
++keyscan: stdin is not a terminal
+FAIL test-notty.sh (exit status: 1)
+

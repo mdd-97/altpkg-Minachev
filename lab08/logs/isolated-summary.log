@@ -1,0 +1,5 @@
+ncurses-missing exit=1
+rhash-missing exit=1
+ncurses-present configure/build/check exit=0
+rhash-present readline-missing configure/build/check exit=0
+ISOLATED_PASS

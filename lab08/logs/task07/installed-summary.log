@@ -1,0 +1,2 @@
+INSTALLED_PTY_PASS mode=on exit=0 transcript=/home/user/rdsu-lab08/repo/lab08/logs/task07/installed-on.typescript
+INSTALLED_PTY_PASS mode=off exit=0 transcript=/home/user/rdsu-lab08/repo/lab08/logs/task07/installed-off.typescript

@@ -1,0 +1,17 @@
+make  check-TESTS
+make[1]: Entering directory '/home/user/rdsu-lab08/work/rhash-off'
+make[2]: Entering directory '/home/user/rdsu-lab08/work/rhash-off'
+PASS: test-hashes.py
+============================================================================
+Testsuite summary for rdsu-rhasher-Minachev 1.0
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: Leaving directory '/home/user/rdsu-lab08/work/rhash-off'
+make[1]: Leaving directory '/home/user/rdsu-lab08/work/rhash-off'

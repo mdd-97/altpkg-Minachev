@@ -1,0 +1,5 @@
+AC_PREREQ([2.69])
+AC_INIT([rdsu-keyscan-Minachev], [1.0], [https://github.com/mdd-97/altpkg-Minachev/issues])
+AC_CONFIG_SRCDIR([keyscan.c])
+AC_PROG_CC
+AC_OUTPUT

@@ -1,0 +1,36 @@
+2026-12-11T20:41:18+03:00
+rdsu-alt
+NAME="alt-platform-builder"
+VERSION="11.0"
+ID=altlinux
+VERSION_ID=11.0
+VERSION_CODENAME="Salvia"
+VARIANT="Platform Builder"
+VARIANT_ID="platform-builder"
+RELEASE_TYPE="stable"
+PRETTY_NAME="alt-platform-builder 11.0 (Salvia)"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:platform-builder:11.0"
+BUILD_ID="alt-platform-builder 11.0"
+ALT_BRANCH_ID="p11"
+HOME_URL="https://www.basealt.ru/platform"
+BUG_REPORT_URL="https://bugs.altlinux.org/"
+DOCUMENTATION_URL="https://docs.altlinux.org/"
+SUPPORT_URL="https://support.basealt.ru/"
+LOGO=basealt
+Linux rdsu-alt 6.12.94-6.12-alt1 #1 SMP PREEMPT_DYNAMIC Fri Jun 19 15:23:50 UTC 2026 x86_64 GNU/Linux
+4
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       708Mi       2.9Gi       4.7Mi       4.5Gi       7.1Gi
+Swap:          7.8Gi          0B       7.8Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        32G   23G  6.8G  78% /
+autoconf-2.71-alt1.noarch
+automake-1.16-alt1.noarch
+libtool-2.4.2-alt7.noarch
+gcc-13-alt1.x86_64
+make-4.4.0-alt2.x86_64
+libncurses-devel-6.5.20250705-alt1.x86_64
+pkg-config-0.29.2-alt3.x86_64
+hasher-1.7.7-alt1.noarch
+gear-2.6.0-alt1.noarch

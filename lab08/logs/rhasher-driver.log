@@ -1,0 +1,35 @@
++ export CPPFLAGS=-I/home/user/rdsu-lab08/tools/usr/include
++ CPPFLAGS=-I/home/user/rdsu-lab08/tools/usr/include
++ export 'LDFLAGS=-L/home/user/rdsu-lab08/tools/usr/lib64 -Wl,-rpath,/home/user/rdsu-lab08/tools/usr/lib64'
++ LDFLAGS='-L/home/user/rdsu-lab08/tools/usr/lib64 -Wl,-rpath,/home/user/rdsu-lab08/tools/usr/lib64'
++ cd /home/user/rdsu-lab08/repo/lab08/rhasher
++ autoreconf -fisv
++ export PKG_CONFIG_PATH=/home/user/rdsu-lab08/repo/lab08/rhasher:/home/user/rdsu-lab08/tools/usr/lib64/pkgconfig
++ PKG_CONFIG_PATH=/home/user/rdsu-lab08/repo/lab08/rhasher:/home/user/rdsu-lab08/tools/usr/lib64/pkgconfig
+++ pkg-config --cflags librhash readline
++ export 'CPPFLAGS=-I/home/user/rdsu-lab08/tools/usr/include -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600'
++ CPPFLAGS='-I/home/user/rdsu-lab08/tools/usr/include -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600'
++ rpm -qpl /home/user/rdsu-lab08/rpms/librhash-devel-1.3.5-alt3.x86_64.rpm
++ echo 'librhash.pc supplied by project, not by RPM'
++ pkg-config --modversion librhash readline
++ pkg-config --cflags librhash readline
++ pkg-config --libs librhash readline
++ cd /home/user/rdsu-lab08/work/rhash-on
++ /home/user/rdsu-lab08/repo/lab08/rhasher/configure --with-readline
++ make clean
++ make V=1
++ make check
++ ldd ./rhasher
++ grep libreadline /home/user/rdsu-lab08/repo/lab08/logs/task06/ldd-on.log
+	libreadline.so.8 => /lib64/libreadline.so.8 (0x00007f8e32572000)
++ cp config.h /home/user/rdsu-lab08/repo/lab08/logs/task06/config-on.h.txt
++ cd /home/user/rdsu-lab08/work/rhash-off
++ /home/user/rdsu-lab08/repo/lab08/rhasher/configure --without-readline
++ make clean
++ make V=1
++ make check
++ ldd ./rhasher
++ grep libreadline /home/user/rdsu-lab08/repo/lab08/logs/task06/ldd-off.log
++ cp config.h /home/user/rdsu-lab08/repo/lab08/logs/task06/config-off.h.txt
++ echo RHASHER_LIVE_PASS
+RHASHER_LIVE_PASS

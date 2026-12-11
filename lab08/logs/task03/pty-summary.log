@@ -1,0 +1,2 @@
+config-off.typescript: ['code=27 name=^[']
+config-on.typescript: ['code=265 name=KEY_F(1)']

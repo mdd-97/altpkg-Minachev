@@ -1,0 +1,53 @@
++ hsh-run /home/user/rdsu-lab08/hasher -- mkdir -p /usr/src/lab08
++ tar -cf - -C /home/user/rdsu-lab08/repo/lab08 keyscan rhasher
++ hsh-run /home/user/rdsu-lab08/hasher -- tar -xf - -C /usr/src/lab08
++ hsh-run /home/user/rdsu-lab08/hasher -- rpm -qa
++ sort
++ rc=0
++ hsh-run /home/user/rdsu-lab08/hasher -- /bin/bash -c 'mkdir -p /usr/src/key-missing; cd /usr/src/key-missing; /usr/src/lab08/keyscan/configure'
++ rc=1
++ echo 'ncurses-missing exit=1'
++ tee /home/user/rdsu-lab08/repo/lab08/logs/isolated-summary.log
+ncurses-missing exit=1
++ test 1 '!=' 0
++ grep 'required ncurses library not found' /home/user/rdsu-lab08/repo/lab08/logs/task02/configure-missing.log
+configure: error: required ncurses library not found
++ hsh-run /home/user/rdsu-lab08/hasher -- cat /usr/src/key-missing/config.log
++ rc=0
++ hsh-run /home/user/rdsu-lab08/hasher -- /bin/bash -c 'mkdir -p /usr/src/rhash-missing; cd /usr/src/rhash-missing; /usr/src/lab08/rhasher/configure'
++ rc=1
++ echo 'rhash-missing exit=1'
++ tee -a /home/user/rdsu-lab08/repo/lab08/logs/isolated-summary.log
+rhash-missing exit=1
++ test 1 '!=' 0
++ grep 'required librhash not found' /home/user/rdsu-lab08/repo/lab08/logs/task06-isolated/configure-required-missing.log
+configure: error: required librhash not found
++ hsh-install /home/user/rdsu-lab08/hasher libncurses-devel
++ hsh-run /home/user/rdsu-lab08/hasher -- /bin/bash -c 'mkdir -p /usr/src/key-present; cd /usr/src/key-present; /usr/src/lab08/keyscan/configure && make V=1 && make check'
++ hsh-run /home/user/rdsu-lab08/hasher -- cat /usr/src/key-present/config.log
++ echo 'ncurses-present configure/build/check exit=0'
++ h2=/home/user/rdsu-lab08/hasher-rhash
++ mkdir -p /home/user/rdsu-lab08/hasher-rhash
++ hsh --apt-config=/home/user/rdsu-lab08/apt/apt.conf --cache-dir=/home/user/rdsu-lab08/hasher/cache --initroot-only --workdir=/home/user/rdsu-lab08/hasher-rhash
++ hsh-install /home/user/rdsu-lab08/hasher-rhash gcc make python3 librhash-devel
++ hsh-run /home/user/rdsu-lab08/hasher-rhash -- mkdir -p /usr/src/lab08
++ tar -cf - -C /home/user/rdsu-lab08/repo/lab08 rhasher
++ hsh-run /home/user/rdsu-lab08/hasher-rhash -- tar -xf - -C /usr/src/lab08
++ hsh-run /home/user/rdsu-lab08/hasher-rhash -- rpm -qa
++ sort
++ grep '^libreadline-devel-' /home/user/rdsu-lab08/repo/lab08/logs/task06-isolated/packages-optional-missing.list
++ hsh-run /home/user/rdsu-lab08/hasher-rhash -- /bin/bash -c 'mkdir -p /usr/src/rhash-optional; cd /usr/src/rhash-optional; /usr/src/lab08/rhasher/configure && make V=1 && make check && ldd rhasher'
++ hsh-run /home/user/rdsu-lab08/hasher-rhash -- cat /usr/src/rhash-optional/config.h
++ grep '^/\* #undef HAVE_READLINE \*/' /home/user/rdsu-lab08/repo/lab08/logs/task06-isolated/config-optional.h.txt
+/* #undef HAVE_READLINE */
++ echo 'rhash-present readline-missing configure/build/check exit=0'
++ echo ISOLATED_PASS
++ cat /home/user/rdsu-lab08/repo/lab08/logs/isolated-summary.log
+ncurses-missing exit=1
+rhash-missing exit=1
+ncurses-present configure/build/check exit=0
+rhash-present readline-missing configure/build/check exit=0
+ISOLATED_PASS
++ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        32G   26G  3.7G  88% /

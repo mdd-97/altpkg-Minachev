@@ -1,0 +1,9 @@
+# Project metadata for ALT p11 librhash-devel 1.3.5, which ships no .pc file.
+prefix=/usr
+libdir=${prefix}/lib64
+includedir=${prefix}/include
+Name: LibRHash
+Description: LibRHash 1.3.5 metadata supplied by this lab
+Version: 1.3.5
+Libs: -L${libdir} -lrhash
+Cflags: -I${includedir}

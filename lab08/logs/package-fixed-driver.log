@@ -1,0 +1,67 @@
++ cp /home/user/rdsu-lab08/repo/lab08/specs/rdsu-keyscan.spec /home/user/rdsu-lab08/package/
++ cp /home/user/rdsu-lab08/repo/lab08/specs/PACKAGE_README.md /home/user/rdsu-lab08/package/README.md
++ cd /home/user/rdsu-lab08/package
++ paths=(rdsu-keyscan.spec README.md)
++ git status --short
++ printf 'CANDIDATE %s\n' rdsu-keyscan.spec README.md
++ git add --dry-run -- rdsu-keyscan.spec README.md
++ git add -- rdsu-keyscan.spec README.md
++ git diff --cached --name-status
++ git commit -m 'Bound keypad macro arguments and document package build'
+[main d0a1afa] Bound keypad macro arguments and document package build
+ 2 files changed, 32 insertions(+), 1 deletion(-)
+ create mode 100644 README.md
++ sha256sum rdsu-keyscan.spec
++ for mode in on off
++ args=()
++ [[ on = on ]]
++ gear-hsh --apt-config=/home/user/rdsu-lab08/apt/apt.conf --lazy --workdir=/home/user/rdsu-lab08/hasher
++ grep -q 'invalid option\|Unknown option' /home/user/rdsu-lab08/repo/lab08/logs/task07/build-on.log
++ [[ on = on ]]
++ grep -q -- --enable-keypad /home/user/rdsu-lab08/repo/lab08/logs/task07/build-on.log
++ grep -Eq '# FAIL:[[:space:]]+0' /home/user/rdsu-lab08/repo/lab08/logs/task07/build-on.log
++ cp /home/user/rdsu-lab08/hasher/repo/x86_64/RPMS.hasher/rdsu-keyscan-1.0-alt1.x86_64.rpm /home/user/rdsu-lab08/rpm-on/
++ for mode in on off
++ args=()
++ [[ off = on ]]
++ args+=(--rpmbuild-args='--disable keypad')
++ gear-hsh --apt-config=/home/user/rdsu-lab08/apt/apt.conf --lazy --workdir=/home/user/rdsu-lab08/hasher '--rpmbuild-args=--disable keypad'
++ grep -q 'invalid option\|Unknown option' /home/user/rdsu-lab08/repo/lab08/logs/task07/build-off.log
++ [[ off = on ]]
++ grep -q -- --disable-keypad /home/user/rdsu-lab08/repo/lab08/logs/task07/build-off.log
++ grep -Eq '# FAIL:[[:space:]]+0' /home/user/rdsu-lab08/repo/lab08/logs/task07/build-off.log
++ cp /home/user/rdsu-lab08/hasher/repo/x86_64/RPMS.hasher/rdsu-keyscan-1.0-alt1.x86_64.rpm /home/user/rdsu-lab08/rpm-off/
++ sha256sum rdsu-keyscan.spec
++ diff -u /home/user/rdsu-lab08/repo/lab08/logs/task07/spec-before.sha256 /home/user/rdsu-lab08/repo/lab08/logs/task07/spec-after.sha256
++ for mode in on off
++ hsh-run /home/user/rdsu-lab08/hasher -- mkdir -p /usr/src/keyscan-install
++ tar -cf - -C /home/user/rdsu-lab08/rpm-on rdsu-keyscan-1.0-alt1.x86_64.rpm
++ hsh-run /home/user/rdsu-lab08/hasher -- tar -xf - -C /usr/src/keyscan-install
++ hsh-run --rooter /home/user/rdsu-lab08/hasher -- rpm -U --replacepkgs /usr/src/keyscan-install/rdsu-keyscan-1.0-alt1.x86_64.rpm
++ hsh-run /home/user/rdsu-lab08/hasher -- /bin/bash -c 'command -v keyscan; rpm -q rdsu-keyscan; sha256sum /usr/bin/keyscan'
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-command.py on /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-on.typescript /home/user/rdsu-lab08/hasher
++ mv /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-summary.log /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-initial-no-pty.log
++ mv /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-on.typescript /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-on-initial-no-pty.typescript
++ for mode in on off
++ hsh-run /home/user/rdsu-lab08/hasher -- mkdir -p /usr/src/keyscan-install
++ tar -cf - -C /home/user/rdsu-lab08/rpm-on rdsu-keyscan-1.0-alt1.x86_64.rpm
++ hsh-run /home/user/rdsu-lab08/hasher -- tar -xf - -C /usr/src/keyscan-install
++ hsh-run --rooter /home/user/rdsu-lab08/hasher -- rpm -U --replacepkgs /usr/src/keyscan-install/rdsu-keyscan-1.0-alt1.x86_64.rpm
++ hsh-run /home/user/rdsu-lab08/hasher -- /bin/bash -c 'command -v keyscan; rpm -q rdsu-keyscan; sha256sum /usr/bin/keyscan'
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-command.py on /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-on.typescript /home/user/rdsu-lab08/hasher
++ for mode in on off
++ hsh-run /home/user/rdsu-lab08/hasher -- mkdir -p /usr/src/keyscan-install
++ tar -cf - -C /home/user/rdsu-lab08/rpm-off rdsu-keyscan-1.0-alt1.x86_64.rpm
++ hsh-run /home/user/rdsu-lab08/hasher -- tar -xf - -C /usr/src/keyscan-install
++ hsh-run --rooter /home/user/rdsu-lab08/hasher -- rpm -U --replacepkgs /usr/src/keyscan-install/rdsu-keyscan-1.0-alt1.x86_64.rpm
++ mv /home/user/rdsu-lab08/repo/lab08/logs/task07/install-off.log /home/user/rdsu-lab08/repo/lab08/logs/task07/install-off-initial-upgrade.log
++ hsh-run --rooter /home/user/rdsu-lab08/hasher -- rpm -i --replacepkgs /usr/src/keyscan-install/rdsu-keyscan-1.0-alt1.x86_64.rpm
++ hsh-run /home/user/rdsu-lab08/hasher -- /bin/bash -c 'command -v keyscan; rpm -q rdsu-keyscan; sha256sum /usr/bin/keyscan'
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-command.py off /home/user/rdsu-lab08/repo/lab08/logs/task07/installed-off.typescript /home/user/rdsu-lab08/hasher
++ printf 'on-build exit=0\noff-build exit=0\ninstalled-on exit=0\ninstalled-off exit=0\nPACKAGE_PASS\n'
++ cat /home/user/rdsu-lab08/repo/lab08/logs/task07/summary.log
+on-build exit=0
+off-build exit=0
+installed-on exit=0
+installed-off exit=0
+PACKAGE_PASS

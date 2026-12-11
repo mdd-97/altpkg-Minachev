@@ -1,0 +1,17 @@
+AC_PREREQ([2.69])
+AC_INIT([rdsu-keyscan-Minachev], [1.0], [https://github.com/mdd-97/altpkg-Minachev/issues])
+AC_CONFIG_SRCDIR([keyscan.c])
+AM_INIT_AUTOMAKE([foreign subdir-objects])
+AC_CONFIG_HEADERS([config.h])
+AC_PROG_CC
+AC_CHECK_LIB([ncurses], [initscr], [], [AC_MSG_ERROR([required ncurses library not found])])
+AC_CHECK_LIB([rdsu_nonexistent], [rdsu_missing])
+AC_CHECK_HEADERS([unistd.h stdio.h stdlib.h string.h])
+AC_CHECK_HEADER([ncurses.h], [], [AC_MSG_ERROR([required ncurses.h header not found])])
+AC_ARG_ENABLE([keypad], [AS_HELP_STRING([--disable-keypad], [disable function key recognition])], [], [enable_keypad=yes])
+AS_CASE([$enable_keypad], [yes], [AC_DEFINE([ENABLE_KEYPAD], [1], [Recognize function keys])], [no], [], [AC_MSG_ERROR([keypad must be yes or no])])
+AC_ARG_WITH([margin], [AS_HELP_STRING([--with-margin=N], [window margin in columns (default 2)])], [], [with_margin=2])
+AS_CASE([$with_margin], [""|*[[!0-9]]*], [AC_MSG_ERROR([margin must be a nonnegative integer])])
+AC_DEFINE_UNQUOTED([WINDOW_MARGIN], [$with_margin], [Window margin])
+AC_CONFIG_FILES([Makefile])
+AC_OUTPUT

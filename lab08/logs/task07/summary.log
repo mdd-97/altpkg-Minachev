@@ -1,0 +1,5 @@
+on-build exit=0
+off-build exit=0
+installed-on exit=0
+installed-off exit=0
+PACKAGE_PASS

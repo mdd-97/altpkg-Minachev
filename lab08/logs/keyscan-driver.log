@@ -1,0 +1,97 @@
++ cp -a /home/user/rdsu-lab08/repo/lab08/keyscan /home/user/rdsu-lab08/work/manual
++ cd /home/user/rdsu-lab08/work/manual
++ gcc -Wall -Wextra -Werror -DENABLE_KEYPAD=1 -DWINDOW_MARGIN=2 keyscan.c -lncurses -o keyscan-on
++ gcc -Wall -Wextra -Werror -DWINDOW_MARGIN=5 keyscan.c -lncurses -o keyscan-off
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-keyscan.py ./keyscan-on yes 2 /home/user/rdsu-lab08/repo/lab08/logs/task01/manual-on.typescript
+PTY PASS keypad=yes margin=2 F1_name=yes exit=0 transcript=/home/user/rdsu-lab08/repo/lab08/logs/task01/manual-on.typescript
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-keyscan.py ./keyscan-off no 5 /home/user/rdsu-lab08/repo/lab08/logs/task01/manual-off.typescript
+PTY PASS keypad=no margin=5 F1_name=no exit=0 transcript=/home/user/rdsu-lab08/repo/lab08/logs/task01/manual-off.typescript
++ rc=0
++ ./keyscan-on
++ rc=2
++ echo 'notty exit=2'
+notty exit=2
++ test 2 = 2
++ mkdir /home/user/rdsu-lab08/work/scan
++ cp keyscan.c /home/user/rdsu-lab08/work/scan/
++ cd /home/user/rdsu-lab08/work/scan
++ autoscan
++ cp configure.scan autoscan.log /home/user/rdsu-lab08/repo/lab08/logs/task01/
+cp: cannot stat 'autoscan.log': No such file or directory
++ cd /home/user/rdsu-lab08/work/scan
++ cat
++ autoconf
++ wc -l configure.ac configure
++ tee /home/user/rdsu-lab08/repo/lab08/logs/task01/line-counts
+     5 configure.ac
+  3813 configure
+  3818 total
+++ wc -l
+++ wc -l
++ test 3813 -ge 500
++ ./configure
++ cp configure.ac /home/user/rdsu-lab08/repo/lab08/logs/task01/minimal-profile.txt
++ cp -a /home/user/rdsu-lab08/repo/lab08/keyscan /home/user/rdsu-lab08/work/no-tests
++ cd /home/user/rdsu-lab08/work/no-tests
++ sed -i '/^TESTS =/d' Makefile.am
++ autoreconf -fisv
++ ./configure
++ make
++ make check
++ test '!' -e test-suite.log
++ cd /home/user/rdsu-lab08/repo/lab08/keyscan
++ autoreconf -fisv
++ ./configure --help
++ cp config.h.in /home/user/rdsu-lab08/repo/lab08/logs/task03/config.h.in.txt
++ ./configure --enable-keypad --with-margin=2
++ cp config.h /home/user/rdsu-lab08/repo/lab08/logs/task03/config-on.h.txt
++ make V=1
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-keyscan.py ./keyscan yes 2 /home/user/rdsu-lab08/repo/lab08/logs/task03/config-on.typescript
+PTY PASS keypad=yes margin=2 F1_name=yes exit=0 transcript=/home/user/rdsu-lab08/repo/lab08/logs/task03/config-on.typescript
++ make check
++ cp test-suite.log /home/user/rdsu-lab08/repo/lab08/logs/task04/suite-good.log
++ cp notty.expected /home/user/rdsu-lab08/work/notty.expected.saved
++ printf 'wrong expected message\n'
++ rc=0
++ make check
++ rc=2
++ echo 'bad-test exit=2'
++ tee /home/user/rdsu-lab08/repo/lab08/logs/task04/negative-summary
+bad-test exit=2
++ test 2 '!=' 0
++ grep 'FAIL: test-notty.sh' /home/user/rdsu-lab08/repo/lab08/logs/task04/check-bad.log
+FAIL: test-notty.sh
++ cp test-suite.log /home/user/rdsu-lab08/repo/lab08/logs/task04/suite-bad.log
++ cp /home/user/rdsu-lab08/work/notty.expected.saved notty.expected
++ make check
++ echo 'restored-test exit=0'
++ make distclean
++ find . -type f
++ LC_ALL=C
++ sort
++ mkdir /home/user/rdsu-lab08/work/build-off
++ cd /home/user/rdsu-lab08/work/build-off
++ /home/user/rdsu-lab08/repo/lab08/keyscan/configure --disable-keypad --with-margin=5
++ cp config.h /home/user/rdsu-lab08/repo/lab08/logs/task03/config-off.h.txt
++ rc=0
++ diff -u /home/user/rdsu-lab08/repo/lab08/logs/task03/config-on.h.txt /home/user/rdsu-lab08/repo/lab08/logs/task03/config-off.h.txt
++ rc=1
++ test 1 = 1
++ make V=1
++ make check
++ python3 /home/user/rdsu-lab08/repo/lab08/check/pty-keyscan.py ./keyscan no 5 /home/user/rdsu-lab08/repo/lab08/logs/task03/config-off.typescript
+PTY PASS keypad=no margin=5 F1_name=no exit=0 transcript=/home/user/rdsu-lab08/repo/lab08/logs/task03/config-off.typescript
++ cd /home/user/rdsu-lab08/repo/lab08/keyscan
++ find . -type f
++ LC_ALL=C
++ sort
++ diff -u /home/user/rdsu-lab08/repo/lab08/logs/task05/source-before.list /home/user/rdsu-lab08/repo/lab08/logs/task05/source-after.list
++ cd /home/user/rdsu-lab08/work
++ rm -rf -- build-off
++ mkdir build-again
++ cd build-again
++ /home/user/rdsu-lab08/repo/lab08/keyscan/configure --enable-keypad --with-margin=2
++ make
++ make check
++ echo KEYSCAN_TASKS_1_5_PASS
+KEYSCAN_TASKS_1_5_PASS

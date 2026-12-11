@@ -1,0 +1,6 @@
+ M rdsu-keyscan.spec
+?? README.md
+CANDIDATE rdsu-keyscan.spec
+CANDIDATE README.md
+add 'rdsu-keyscan.spec'
+add 'README.md'

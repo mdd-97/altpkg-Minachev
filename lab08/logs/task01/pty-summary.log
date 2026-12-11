@@ -1,0 +1,2 @@
+manual-off.typescript: ['code=27 name=^[']
+manual-on.typescript: ['code=265 name=KEY_F(1)']

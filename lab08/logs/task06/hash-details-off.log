@@ -1,0 +1,2 @@
+12 hash comparisons PASS; errors continued; pipe EOF exit=0
+PASS test-hashes.py (exit status: 0)
