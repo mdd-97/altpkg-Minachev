@@ -1,0 +1,14 @@
+command: grep \^\\\(\[a-z\]\[a-z\]\*\\\)\ \\1\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/backrefs.in
+cat cat
+hi hi
+command: grep -v \^\\\(\[a-z\]\[a-z\]\*\\\)\ \\1\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/backrefs.in
+cat dog
+hi hi0
+aaaaaaaaaa
+command: grep \^\\\(\[a-z\]\[a-z\]\*\\\)\ \\10\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/backrefs.in
+hi hi0
+command: grep \^\\\(\[a-z\]\[a-z\]\*\\\)\ \\1\[0\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/backrefs.in
+hi hi0
+command: sed -E s/\(a\)\(b\)\(c\)\(d\)\(e\)\(f\)\(g\)\(h\)\(i\)\(j\)/\\9\\10/ /tmp/.private/user/tmp.4k1tKsosPi/ten
+ia0
+exit=0

@@ -1,0 +1,17 @@
+single quotes / builtin
+\\\\
+double quotes / builtin
+\\
+single quotes / external
+\\\\
+double quotes / external
+\\
+single quotes / builtin
+\\
+double quotes / builtin
+\
+single quotes / external
+\\\\
+double quotes / external
+\\
+exit=0

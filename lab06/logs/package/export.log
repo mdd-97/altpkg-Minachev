@@ -1,0 +1,33 @@
+total 56
+-rw-r--r-- 1 user user 51200 Dec 14 21:54 rdsu-regex-1.0.tar
+-rw-r--r-- 1 user user   676 Dec 14 21:54 rdsu-regex.spec
+rdsu-regex-1.0/
+rdsu-regex-1.0/.gear/
+rdsu-regex-1.0/.gear/rules
+rdsu-regex-1.0/.gitignore
+rdsu-regex-1.0/check/
+rdsu-regex-1.0/check/argv-bytes.sh
+rdsu-regex-1.0/check/argv.expected
+rdsu-regex-1.0/check/backrefs.in
+rdsu-regex-1.0/check/check-lab06.sh
+rdsu-regex-1.0/check/check-memory.sh
+rdsu-regex-1.0/check/check-programs.sh
+rdsu-regex-1.0/check/check-text.sh
+rdsu-regex-1.0/check/corpus.txt
+rdsu-regex-1.0/check/echo-bash.expected
+rdsu-regex-1.0/check/echo-zsh.expected
+rdsu-regex-1.0/check/expressions.tsv
+rdsu-regex-1.0/check/groups.expected
+rdsu-regex-1.0/check/groups.in
+rdsu-regex-1.0/check/locale.in
+rdsu-regex-1.0/check/replacements.txt
+rdsu-regex-1.0/check/shell-echo.sh
+rdsu-regex-1.0/rdsu-regex.spec
+rdsu-regex-1.0/sources/
+rdsu-regex-1.0/sources/.gitignore
+rdsu-regex-1.0/sources/Makefile
+rdsu-regex-1.0/sources/regex-util.c
+rdsu-regex-1.0/sources/regex-util.h
+rdsu-regex-1.0/sources/rxgrep.c
+rdsu-regex-1.0/sources/rxsub.c
+exit=0

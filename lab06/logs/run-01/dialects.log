@@ -1,0 +1,18 @@
+command: grep \^\\\(a\[0-9\]\\\{1\,2\\\}\\\)\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+a1
+a2
+a12
+command: grep -E \^\(a\[0-9\]\{1\,2\}\)\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+a1
+a2
+a12
+BRE ^a+$: rc=1 (no matches)
+command: grep -E \^a+\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+aaa
+command: grep \^a\\+\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+aaa
+command: grep -E \^a\\+\$ /tmp/.private/user/tmp.BMMi4K3iwU/plus
+a+
+command: grep \^a+\$ /tmp/.private/user/tmp.BMMi4K3iwU/plus
+a+
+exit=0

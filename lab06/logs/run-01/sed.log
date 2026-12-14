@@ -1,0 +1,9 @@
+command: sed s/ab/X/ /tmp/.private/user/tmp.apqdYPzkH4/sed
+X ab
+command: sed s/ab/X/g /tmp/.private/user/tmp.apqdYPzkH4/sed
+X X
+command: sed -E s/\(\(a\)\(b\)\)/\<\\1\>\|\\2\|\\3/g /tmp/.private/user/tmp.apqdYPzkH4/sed
+<ab>|a|b <ab>|a|b
+command: sed y/ab/xy/ /tmp/.private/user/tmp.apqdYPzkH4/sed
+xy xy
+exit=0

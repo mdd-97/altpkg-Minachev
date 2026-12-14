@@ -1,0 +1,6 @@
+make: Entering directory '/tmp/.private/user/tmp.MIr4eMMMHW/sources'
+cc -D_POSIX_C_SOURCE=200809L -O2 -g -std=c11 -Wall -Wextra -Wpedantic  -DLAB06_LEAK_EXPERIMENT -o rxgrep-leak rxgrep.c regex-util.c 
+make: Leaving directory '/tmp/.private/user/tmp.MIr4eMMMHW/sources'
+Input size: 33554432
+RSS normal=1616 KiB, leak=34772 KiB
+exit=0

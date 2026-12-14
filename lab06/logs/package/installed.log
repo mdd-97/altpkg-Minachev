@@ -1,0 +1,27 @@
+RPM metadata
+rdsu-regex 1.0-alt1 x86_64
+rdsu-regex-debuginfo 1.0-alt1 x86_64
+/usr/bin/rxgrep
+/usr/bin/rxsub
+package rdsu-regex is not installed
+Before installation: rpm -q exit=1
+<13>Dec 14 18:55:32 rpm: rdsu-regex-1.0-alt1 1797274318 installed
+rpm -i exit=0
+hsh-run: Executing wrapper: systemd-run  --user --scope --same-dir --property=Delegate=yes --send-sighup --collect
+Running as unit: run-p11838-i12138.scope; invocation ID: 1fb7b65720e749e7b524d6642797b01e
+/usr/bin/rxgrep
+/usr/bin/rxsub
+123
+0
+42
+a12--
+1	0	1	a
+2	1	3	12
+3	3	5	--
+beta
+1	0	4	beta
+2	-1	-1	
+3	4	4	
+42-id stop
+Installed filter, capture groups and substitution: diff exit=0
+exit=0

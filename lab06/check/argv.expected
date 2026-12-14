@@ -1,0 +1,4 @@
+single:   5c 5c 5c 5c
+double:   5c 5c
+unquoted:  5c 5c
+ANSI-C:   5c

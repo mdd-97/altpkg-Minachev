@@ -1,0 +1,27 @@
+[main (root-commit) 121ac8e] 1.0-alt1
+ 25 files changed, 620 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100644 .gitignore
+ create mode 100644 check/argv-bytes.sh
+ create mode 100644 check/argv.expected
+ create mode 100644 check/backrefs.in
+ create mode 100755 check/check-lab06.sh
+ create mode 100755 check/check-memory.sh
+ create mode 100755 check/check-programs.sh
+ create mode 100755 check/check-text.sh
+ create mode 100644 check/corpus.txt
+ create mode 100644 check/echo-bash.expected
+ create mode 100644 check/echo-zsh.expected
+ create mode 100644 check/expressions.tsv
+ create mode 100644 check/groups.expected
+ create mode 100644 check/groups.in
+ create mode 100644 check/locale.in
+ create mode 100644 check/replacements.txt
+ create mode 100644 check/shell-echo.sh
+ create mode 100644 rdsu-regex.spec
+ create mode 100644 sources/.gitignore
+ create mode 100644 sources/Makefile
+ create mode 100644 sources/regex-util.c
+ create mode 100644 sources/regex-util.h
+ create mode 100644 sources/rxgrep.c
+ create mode 100644 sources/rxsub.c

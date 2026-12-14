@@ -1,0 +1,8 @@
+--- original.tsv	2026-12-14 21:47:28.693397408 +0300
++++ check/expressions.tsv	2026-12-14 21:47:28.706397416 +0300
+@@ -1,4 +1,4 @@
+-literal	b	2
++literal	NO_SUCH_TEXT	2
+ any	^a.$	2
+ range	[0-9]	7
+ negated	^[^a-z]	7

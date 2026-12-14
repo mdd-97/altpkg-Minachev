@@ -1,0 +1,9 @@
+make: Entering directory '/tmp/.private/user/tmp.MIr4eMMMHW/sources'
+rm -f rxgrep rxsub rxgrep-leak *.o
+cc -O2 -g -std=c11 -Wall -Wextra -Wpedantic -D_POSIX_C_SOURCE=200809L  -c -o rxgrep.o rxgrep.c
+cc -O2 -g -std=c11 -Wall -Wextra -Wpedantic -D_POSIX_C_SOURCE=200809L  -c -o regex-util.o regex-util.c
+cc   rxgrep.o regex-util.o   -o rxgrep
+cc -O2 -g -std=c11 -Wall -Wextra -Wpedantic -D_POSIX_C_SOURCE=200809L  -c -o rxsub.o rxsub.c
+cc   rxsub.o regex-util.o   -o rxsub
+make: Leaving directory '/tmp/.private/user/tmp.MIr4eMMMHW/sources'
+exit=0

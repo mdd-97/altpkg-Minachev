@@ -1,3 +1,5 @@
-*.docx
 *.o
-*.bin
+/rxgrep
+/rxsub
+/rxgrep-leak
+*.docx

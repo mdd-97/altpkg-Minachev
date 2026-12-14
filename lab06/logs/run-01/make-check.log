@@ -1,0 +1,22 @@
+make: Entering directory '/tmp/.private/user/tmp.YyZDRF7U1e/sources'
+bash "/home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/check-programs.sh" "/tmp/.private/user/tmp.YyZDRF7U1e/sources" "/home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check"
+filter ^a: grep=0 rxgrep=0
+filter ^[0-9]+$: grep=0 rxgrep=0
+filter ^(alpha|beta)$: grep=0 rxgrep=0
+filter ^.{3}$: grep=0 rxgrep=0
+filter end$: grep=0 rxgrep=0
+filter ^no_such_line$: grep=1 rxgrep=1
+filter XYZ$: grep=0 rxgrep=0
+a12--
+1	0	1	a
+2	1	3	12
+3	3	5	--
+beta
+1	0	4	beta
+2	-1	-1	
+3	4	4	
+/tmp/.private/user/tmp.YyZDRF7U1e/sources/rxgrep: rc=2, stderr=Usage: /tmp/.private/user/tmp.YyZDRF7U1e/sources/rxgrep [--groups] ERE
+/tmp/.private/user/tmp.YyZDRF7U1e/sources/rxgrep (: rc=2, stderr=Unmatched ( or \(
+make: *** [Makefile:19: check] Error 1
+make: Leaving directory '/tmp/.private/user/tmp.YyZDRF7U1e/sources'
+exit=2

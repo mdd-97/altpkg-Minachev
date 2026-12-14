@@ -1,0 +1,10 @@
+check/argv-bytes.sh exit=0
+check/check-lab06.sh exit=0
+check/check-memory.sh exit=0
+check/check-programs.sh exit=0
+check/check-text.sh exit=0
+check/shell-echo.sh exit=0
+specs/accept-published.sh exit=0
+specs/build-package.sh exit=0
+specs/check-installed.sh exit=0
+specs/hasher-driver.sh exit=0

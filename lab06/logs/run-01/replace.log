@@ -1,0 +1,13 @@
+first: xba
+groups: 42-id stop
+no-match: abc
+begin: +abc
+end: abc+
+whole: x[aa]
+optional: X
+backslash: \a
+literal-amp: &
+delete: ac
+nested: xd-ab-abcz
+empty-input: empty
+exit=0

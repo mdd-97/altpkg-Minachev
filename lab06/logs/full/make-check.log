@@ -1,0 +1,38 @@
+make: Entering directory '/tmp/.private/user/tmp.MIr4eMMMHW/sources'
+bash "/home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/check-programs.sh" "/tmp/.private/user/tmp.MIr4eMMMHW/sources" "/home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check"
+filter ^a: grep=0 rxgrep=0
+filter ^[0-9]+$: grep=0 rxgrep=0
+filter ^(alpha|beta)$: grep=0 rxgrep=0
+filter ^.{3}$: grep=0 rxgrep=0
+filter end$: grep=0 rxgrep=0
+filter ^no_such_line$: grep=1 rxgrep=1
+filter XYZ$: grep=0 rxgrep=0
+a12--
+1	0	1	a
+2	1	3	12
+3	3	5	--
+beta
+1	0	4	beta
+2	-1	-1	
+3	4	4	
+/tmp/.private/user/tmp.MIr4eMMMHW/sources/rxgrep: rc=2, stderr=Usage: /tmp/.private/user/tmp.MIr4eMMMHW/sources/rxgrep [--groups] ERE
+/tmp/.private/user/tmp.MIr4eMMMHW/sources/rxgrep (: rc=2, stderr=Unmatched ( or \(
+first: xba
+groups: 42-id stop
+no-match: abc
+begin: +abc
+end: abc+
+whole: x[aa]
+optional: X
+backslash: \a
+literal-amp: &
+delete: ac
+nested: xd-ab-abcz
+empty-input: empty
+/tmp/.private/user/tmp.MIr4eMMMHW/sources/rxsub (a) \2 a: rc=2, stderr=No capture group 2
+/tmp/.private/user/tmp.MIr4eMMMHW/sources/rxsub ( x a: rc=2, stderr=Unmatched ( or \(
+/tmp/.private/user/tmp.MIr4eMMMHW/sources/rxsub: rc=2, stderr=Usage: /tmp/.private/user/tmp.MIr4eMMMHW/sources/rxsub ERE REPLACEMENT TEXT
+sed -E s/(a)/\2/: rc=1, stderr=sed: -e expression #1, char 9: invalid reference \2 on 's' command's RHS
+sed -E s/(/x/: rc=1, stderr=sed: -e expression #1, char 6: Unmatched ( or \(
+make: Leaving directory '/tmp/.private/user/tmp.MIr4eMMMHW/sources'
+exit=0

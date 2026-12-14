@@ -1,0 +1,38 @@
+kind	ERE	expected	actual
+literal	b	2	2
+any	^a.$	2	2
+range	[0-9]	7	7
+negated	^[^a-z]	7	7
+group	^(alpha|beta)$	2	2
+zero_or_more	a*	17	17
+one_or_more	a+	7	7
+start	^a	5	5
+end	end$	1	1
+whole	^(zip|beta)$	2	2
+identifier	^[A-Za-z_][A-Za-z_0-9]*$	9	9
+integer	^[0-9]+$	3	3
+alternate	^(zip|alpha)$	2	2
+exact	^[0-9]{2}$	1	1
+interval	^[0-9]{2,3}$	2	2
+command: grep -E \^\(zip\|beta\)\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+beta
+zip
+command: grep -E \^\[0-9\]+\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+123
+0
+42
+command: grep -E \^\[A-Za-z_\]\[A-Za-z_0-9\]\*\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/corpus.txt
+alpha
+a1
+a2
+a12
+beta
+zip
+_temp
+aaa
+zzababa
+command: grep -nboE ab\|aba\|ba /tmp/.private/user/tmp.uAsm6pIVvN/position
+1:1:aba
+1:4:ba
+Rejected: ab at byte 1 (shorter); ba at byte 2 (later).
+exit=0

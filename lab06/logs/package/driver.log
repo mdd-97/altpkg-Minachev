@@ -1,0 +1,84 @@
++ cp -R /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/sources /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check /home/user/rdsu-lab06-regex.dfhaf3SP/package/
++ cp /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/specs/rules /home/user/rdsu-lab06-regex.dfhaf3SP/package/.gear/
++ cp /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/specs/rdsu-regex.spec /home/user/rdsu-lab06-regex.dfhaf3SP/package/
++ printf '*.docx\n'
++ cd /home/user/rdsu-lab06-regex.dfhaf3SP/package
++ git -c init.defaultBranch=main init
+Initialized empty Git repository in /home/user/rdsu-lab06-regex.dfhaf3SP/package/.git/
++ git config user.name 'Damir Minachev'
++ git config user.email mdd97@yandex.ru
++ paths=(sources check .gear/rules .gitignore rdsu-regex.spec)
++ git status --short
+?? .gear/
+?? .gitignore
+?? check/
+?? rdsu-regex.spec
+?? sources/
++ printf 'CANDIDATE %s\n' sources check .gear/rules .gitignore rdsu-regex.spec
+CANDIDATE sources
+CANDIDATE check
+CANDIDATE .gear/rules
+CANDIDATE .gitignore
+CANDIDATE rdsu-regex.spec
++ git add --dry-run -- sources check .gear/rules .gitignore rdsu-regex.spec
+add '.gear/rules'
+add '.gitignore'
+add 'check/argv-bytes.sh'
+add 'check/argv.expected'
+add 'check/backrefs.in'
+add 'check/check-lab06.sh'
+add 'check/check-memory.sh'
+add 'check/check-programs.sh'
+add 'check/check-text.sh'
+add 'check/corpus.txt'
+add 'check/echo-bash.expected'
+add 'check/echo-zsh.expected'
+add 'check/expressions.tsv'
+add 'check/groups.expected'
+add 'check/groups.in'
+add 'check/locale.in'
+add 'check/replacements.txt'
+add 'check/shell-echo.sh'
+add 'rdsu-regex.spec'
+add 'sources/.gitignore'
+add 'sources/Makefile'
+add 'sources/regex-util.c'
+add 'sources/regex-util.h'
+add 'sources/rxgrep.c'
+add 'sources/rxsub.c'
++ git add -- sources check .gear/rules .gitignore rdsu-regex.spec
++ git diff --cached --name-status
++ tee /home/user/rdsu-lab06-regex.dfhaf3SP/logs/package/index.log
+A	.gear/rules
+A	.gitignore
+A	check/argv-bytes.sh
+A	check/argv.expected
+A	check/backrefs.in
+A	check/check-lab06.sh
+A	check/check-memory.sh
+A	check/check-programs.sh
+A	check/check-text.sh
+A	check/corpus.txt
+A	check/echo-bash.expected
+A	check/echo-zsh.expected
+A	check/expressions.tsv
+A	check/groups.expected
+A	check/groups.in
+A	check/locale.in
+A	check/replacements.txt
+A	check/shell-echo.sh
+A	rdsu-regex.spec
+A	sources/.gitignore
+A	sources/Makefile
+A	sources/regex-util.c
+A	sources/regex-util.h
+A	sources/rxgrep.c
+A	sources/rxsub.c
++ rg -qi '\.docx$|\.zip$' /home/user/rdsu-lab06-regex.dfhaf3SP/logs/package/index.log
+work/lab06/specs/build-package.sh: line 29: rg: command not found
++ gear-commit
+error: Terminal is dumb, but EDITOR unset
+Please supply the message using either -m or -F option.
++ rc=1
++ printf 'exit=%s\n' 1
+exit=1

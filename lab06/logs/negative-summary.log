@@ -1,0 +1,23 @@
+PASS glob
+FAIL expressions (rc=1)
+kind	ERE	expected	actual
+literal	NO_SUCH_TEXT	2	0
+exit=1
+PASS dialects
+PASS locale
+PASS echo
+PASS backrefs
+PASS sed
+PASS argv
+PASS build
+PASS filter
+PASS groups
+PASS errors
+PASS replace
+PASS replace-errors
+PASS memory
+PASS make-check
+PASS clean
+SKIP hasher (no isolated environment supplied)
+PASS=16 FAIL=1 SKIP=1
+negative exit=1

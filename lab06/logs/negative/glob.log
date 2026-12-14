@@ -1,0 +1,51 @@
+command: printf %s\\n a1.txt a2.txt a3.txt b2.txt note.txt
+a1.txt
+a2.txt
+a3.txt
+b2.txt
+note.txt
+command: printf %s\\n a1.txt a2.txt a3.txt
+a1.txt
+a2.txt
+a3.txt
+command: printf %s\\n a1.txt a3.txt
+a1.txt
+a3.txt
+command: printf %s\\n a1.txt a2.txt
+a1.txt
+a2.txt
+command: printf %s\\n a3.txt
+a3.txt
+command: classify a1.txt a2.txt a3.txt b2.txt
+a1.txt: yes
+a2.txt: yes
+a3.txt: no
+b2.txt: no
+command: printf %s\\n missing\*
+missing*
+command: printf %s\\n a1
+a1
+command: grep -E a\[12\] /home/user/rdsu-lab06-regex.dfhaf3SP/negative.sfVP9da6/check/corpus.txt
+a1
+a2
+a12
+command: grep -E a1 /home/user/rdsu-lab06-regex.dfhaf3SP/negative.sfVP9da6/check/corpus.txt
+a1
+a12
+command: printf %s\\n a\[12\]
+a[12]
+command: grep -E a\[12\] /home/user/rdsu-lab06-regex.dfhaf3SP/negative.sfVP9da6/check/corpus.txt
+a1
+a2
+a12
+command: grep -E a1 /home/user/rdsu-lab06-regex.dfhaf3SP/negative.sfVP9da6/check/corpus.txt
+a1
+a12
+command: printf %s\\n a1 a1.txt a2.txt a3.txt ab.log
+a1
+a1.txt
+a2.txt
+a3.txt
+ab.log
+ERE a* matches all 17 lines
+exit=0

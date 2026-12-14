@@ -1,0 +1,12 @@
+first|a|x|aba
+groups|([a-z]+)([0-9]+)|\2-\1|id42 stop
+no-match|[0-9]+|X|abc
+begin|^|+|abc
+end|$|+|abc
+whole|a+|[&]|xaa
+optional|(a)?b|\1X|b
+backslash|(a)|\\\1|a
+literal-amp|a|\&|a
+delete|b||abc
+nested|((ab)c)(d)|\3-\2-\1|xabcdz
+empty-input|^$|empty|

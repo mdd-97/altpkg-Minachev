@@ -1,0 +1,8 @@
+filter ^a: grep=0 rxgrep=0
+filter ^[0-9]+$: grep=0 rxgrep=0
+filter ^(alpha|beta)$: grep=0 rxgrep=0
+filter ^.{3}$: grep=0 rxgrep=0
+filter end$: grep=0 rxgrep=0
+filter ^no_such_line$: grep=1 rxgrep=1
+filter XYZ$: grep=0 rxgrep=0
+exit=0

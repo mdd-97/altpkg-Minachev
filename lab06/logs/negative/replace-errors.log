@@ -1,0 +1,6 @@
+/tmp/.private/user/tmp.mryrkTX0UK/sources/rxsub (a) \2 a: rc=2, stderr=No capture group 2
+/tmp/.private/user/tmp.mryrkTX0UK/sources/rxsub ( x a: rc=2, stderr=Unmatched ( or \(
+/tmp/.private/user/tmp.mryrkTX0UK/sources/rxsub: rc=2, stderr=Usage: /tmp/.private/user/tmp.mryrkTX0UK/sources/rxsub ERE REPLACEMENT TEXT
+sed -E s/(a)/\2/: rc=1, stderr=sed: -e expression #1, char 9: invalid reference \2 on 's' command's RHS
+sed -E s/(/x/: rc=1, stderr=sed: -e expression #1, char 6: Unmatched ( or \(
+exit=0

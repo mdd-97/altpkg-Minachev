@@ -1,0 +1,26 @@
+class=alpha
+command: grep -E \^\[\[:alpha:\]\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+A
+command: env LC_ALL=ru_RU.UTF-8 grep -E \^\[\[:alpha:\]\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+A
+Ё
+я
+class=digit
+command: grep -E \^\[\[:digit:\]\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+9
+command: env LC_ALL=ru_RU.UTF-8 grep -E \^\[\[:digit:\]\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+9
+class=alnum
+command: grep -E \^\[\[:alnum:\]\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+A
+9
+command: env LC_ALL=ru_RU.UTF-8 grep -E \^\[\[:alnum:\]\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+A
+Ё
+я
+9
+command: grep -E \^\[A-Z\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+A
+command: env LC_ALL=ru_RU.UTF-8 grep -E \^\[A-Z\]\$ /home/user/rdsu-lab06-regex.dfhaf3SP/work/lab06/check/locale.in
+A
+exit=0

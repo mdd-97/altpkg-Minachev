@@ -1,0 +1,20 @@
+PASS glob
+PASS expressions
+PASS dialects
+PASS locale
+PASS echo
+PASS backrefs
+PASS sed
+PASS argv
+PASS build
+PASS filter
+PASS groups
+PASS errors
+PASS replace
+PASS replace-errors
+PASS memory
+PASS make-check
+PASS clean
+SKIP hasher (no isolated environment supplied)
+PASS=17 FAIL=0 SKIP=1
+recovery exit=0

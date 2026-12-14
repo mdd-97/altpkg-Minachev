@@ -1,0 +1,4 @@
+make: Entering directory '/tmp/.private/user/tmp.YyZDRF7U1e/sources'
+rm -f rxgrep rxsub rxgrep-leak *.o
+make: Leaving directory '/tmp/.private/user/tmp.YyZDRF7U1e/sources'
+exit=0
