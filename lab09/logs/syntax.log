@@ -1,0 +1,7 @@
+check/check-lab09.sh exit=0
+check/project-stages.sh exit=0
+check/text-stages.sh exit=0
+specs/accept-published.sh exit=0
+specs/build-package.sh exit=0
+specs/check-installed.sh exit=0
+specs/hasher-driver.sh exit=0

@@ -1,0 +1,63 @@
+.. done.
+msgid_plural "Found %u files\n"
+msgstr[0] "Найдено файлов: %u\n"
+msgstr[1] "Найдено файлов: %u\n"
+msgstr[2] "Найдено файлов: %u\n"
+
+5 translated messages.
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+LC_MESSAGES=C.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+
+LC_MESSAGES=ru_RU.UTF-8
+Пример каталога сообщений
+Проверьте локальные файлы сейчас.
+Вывод готов.
+Найдено 0 файлов
+Найден 1 файл
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+
+LC_MESSAGES=de_DE.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+exit=0

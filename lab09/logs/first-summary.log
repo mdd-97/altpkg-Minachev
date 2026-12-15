@@ -1,0 +1,8 @@
+PASS locale
+PASS trace
+PASS catalog
+PASS update
+PASS plural
+PASS autotools
+SKIP hasher (no isolated environment supplied)
+PASS=6 FAIL=0 SKIP=1

@@ -1,0 +1,49 @@
+PASS locale
+PASS trace
+PASS catalog
+PASS update
+PASS plural
+PASS autotools
+FAIL hasher (rc=1)
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+diff exit=0
+on LC_MESSAGES=de_DE.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Detailed mode is enabled.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+diff exit=0
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/msgmerge --update  --lang=ru --previous ru.po rdsu-locale.pot
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+installing ru.gmo as /usr/src/tmp/rdsu-locale-buildroot/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+	file /usr/bin/rdsu-locale from install of rdsu-locale-1.0-alt1.x86_64 conflicts with file from package rdsu-locale-1.0-alt1.x86_64
+exit=1
+PASS=6 FAIL=1 SKIP=0
+exit=1

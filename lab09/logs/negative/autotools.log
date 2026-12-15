@@ -1,0 +1,31 @@
+#define ENABLE_DETAILS 1
+#define PACKAGE "rdsu-locale"
+gcc -DHAVE_CONFIG_H -I. -I/tmp/.private/user/tmp.VrsygaBr01/autotools/source/src -I..  -DLOCALEDIR=\"/tmp/.private/user/tmp.VrsygaBr01/autotools/locale\"  -Wall -Wextra -g -O2 -MT rdsu_locale-main.o -MD -MP -MF .deps/rdsu_locale-main.Tpo -c -o rdsu_locale-main.o `test -f 'main.c' || echo '/tmp/.private/user/tmp.VrsygaBr01/autotools/source/src/'`main.c
+  test -z "/tmp/.private/user/tmp.VrsygaBr01/autotools/source/po/ru.gmo" || make /tmp/.private/user/tmp.VrsygaBr01/autotools/source/po/ru.gmo
+cd /tmp/.private/user/tmp.VrsygaBr01/autotools/source/po && rm -f ru.gmo && /bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+Message catalog demo
+Проверьте локальные файлы сейчас.
+Вывод готов.
+Подробный режим включён.
+Найдено 0 файлов
+Найден 1 файл
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+--- expected	2026-12-15 16:47:06.438004543 +0000
++++ actual	2026-12-15 16:47:06.424004570 +0000
+@@ -1,4 +1,4 @@
+-Пример каталога сообщений
++Message catalog demo
+ Проверьте локальные файлы сейчас.
+ Вывод готов.
+ Подробный режим включён.
+exit=1

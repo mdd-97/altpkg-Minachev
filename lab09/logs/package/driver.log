@@ -1,0 +1,55 @@
++ cp /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/.gitignore /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/configure.ac /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/Makefile.am /home/user/rdsu-lab09.kc4WaHkO/package/
++ mkdir -p /home/user/rdsu-lab09.kc4WaHkO/package/src /home/user/rdsu-lab09.kc4WaHkO/package/po
++ cp /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/src/main.c /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/src/Makefile.am /home/user/rdsu-lab09.kc4WaHkO/package/src/
++ cp /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/Makevars /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/POTFILES.in /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/LINGUAS /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/ru.po /home/user/rdsu-lab09.kc4WaHkO/package/po/
++ cp /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/specs/rules /home/user/rdsu-lab09.kc4WaHkO/package/.gear/
++ cp /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/specs/rdsu-locale.spec /home/user/rdsu-lab09.kc4WaHkO/package/
++ cd /home/user/rdsu-lab09.kc4WaHkO/package
++ git -c init.defaultBranch=main init
+Initialized empty Git repository in /home/user/rdsu-lab09.kc4WaHkO/package/.git/
++ git config user.name 'Damir Minachev'
++ git config user.email mdd97@yandex.ru
++ paths=(.gitignore .gear/rules configure.ac Makefile.am src/main.c src/Makefile.am po/Makevars po/POTFILES.in po/LINGUAS po/ru.po rdsu-locale.spec)
++ git status --short --untracked-files=all
++ printf 'CANDIDATE %s\n' .gitignore .gear/rules configure.ac Makefile.am src/main.c src/Makefile.am po/Makevars po/POTFILES.in po/LINGUAS po/ru.po rdsu-locale.spec
++ git add --dry-run -- .gitignore .gear/rules configure.ac Makefile.am src/main.c src/Makefile.am po/Makevars po/POTFILES.in po/LINGUAS po/ru.po rdsu-locale.spec
++ git add -- .gitignore .gear/rules configure.ac Makefile.am src/main.c src/Makefile.am po/Makevars po/POTFILES.in po/LINGUAS po/ru.po rdsu-locale.spec
++ git diff --cached --name-status
++ grep -Ei '\.(docx|pdf|zip|mo|gmo|pot)$' /home/user/rdsu-lab09.kc4WaHkO/logs/package/stage-after.log
++ GIT_EDITOR=true
++ gear-commit
+[main (root-commit) c492c27] 1.0-alt1
+ 11 files changed, 251 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100644 .gitignore
+ create mode 100644 Makefile.am
+ create mode 100644 configure.ac
+ create mode 100644 po/LINGUAS
+ create mode 100644 po/Makevars
+ create mode 100644 po/POTFILES.in
+ create mode 100644 po/ru.po
+ create mode 100644 rdsu-locale.spec
+ create mode 100644 src/Makefile.am
+ create mode 100644 src/main.c
++ git log -1 '--format=%H %s'
++ sha256sum rdsu-locale.spec
++ for mode in on off
++ mkdir /home/user/rdsu-lab09.kc4WaHkO/rpm-on
++ args=()
++ [[ on = off ]]
++ gear-hsh --apt-config=/home/user/rdsu-lab09.kc4WaHkO/apt/apt.conf --lazy --workdir=/home/user/rdsu-lab09.kc4WaHkO/hasher
++ printf '%s exit=0\n' on
++ tee -a /home/user/rdsu-lab09.kc4WaHkO/logs/package/build-status.log
+on exit=0
++ target=/home/user/rdsu-lab09.kc4WaHkO/hasher/repo/x86_64/RPMS.hasher/rdsu-locale-1.0-alt1.x86_64.rpm
++ cp /home/user/rdsu-lab09.kc4WaHkO/hasher/repo/x86_64/RPMS.hasher/rdsu-locale-1.0-alt1.x86_64.rpm /home/user/rdsu-lab09.kc4WaHkO/rpm-on/
++ rpm -qpl /home/user/rdsu-lab09.kc4WaHkO/hasher/repo/x86_64/RPMS.hasher/rdsu-locale-1.0-alt1.x86_64.rpm
++ for mode in on off
++ mkdir /home/user/rdsu-lab09.kc4WaHkO/rpm-off
++ args=()
++ [[ off = off ]]
++ args=(--rpmbuild-args='--disable details')
++ gear-hsh --apt-config=/home/user/rdsu-lab09.kc4WaHkO/apt/apt.conf --lazy --workdir=/home/user/rdsu-lab09.kc4WaHkO/hasher '--rpmbuild-args=--disable details'
++ rc=1
++ echo exit=1
+exit=1

@@ -1,0 +1,17 @@
++ ./configure --build=x86_64-alt-linux --host=x86_64-alt-linux --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/lib --localstatedir=/var/lib --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --disable-silent-rules --runstatedir=/var/run --without-included-gettext --enable-details
++ ./configure --build=x86_64-alt-linux --host=x86_64-alt-linux --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/lib --localstatedir=/var/lib --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --disable-silent-rules --runstatedir=/var/run --without-included-gettext --disable-details
+glibc-locales-2.38.0.223.f053ff-alt1.p11.1.x86_64
+C.utf8
+de_DE.utf8
+ru_RU.utf8
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/msgmerge --update  --lang=ru --previous ru.po rdsu-locale.pot
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+installing ru.gmo as /usr/src/tmp/rdsu-locale-buildroot/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+<13>Dec 15 16:57:12 rpm: rdsu-locale-1.0-alt1 1797353317 installed
+on rpm -i exit=0
+rdsu-locale-1.0-alt1.x86_64
+exit=1

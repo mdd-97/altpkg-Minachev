@@ -1,0 +1,40 @@
+# Russian messages for rdsu-locale.
+msgid ""
+msgstr ""
+"Project-Id-Version: rdsu-locale 1.0\n"
+"Report-Msgid-Bugs-To: mdd97@yandex.ru\n"
+"POT-Creation-Date: 2026-12-15 19:37+0300\n"
+"PO-Revision-Date: 2026-12-15 19:40+0300\n"
+"Last-Translator: Damir Minachev <mdd97@yandex.ru>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#. TRANSLATORS: Heading of the command-line demo.
+#: src/main.c
+msgid "Message catalog demo"
+msgstr "Пример каталога сообщений"
+
+#: src/main.c
+msgid "Inspect the local files now."
+msgstr "Проверьте локальные файлы сейчас."
+
+#: src/main.c
+msgid "Output is ready."
+msgstr "Вывод готов."
+
+#: src/main.c
+msgid "Detailed mode is enabled."
+msgstr "Подробный режим включён."
+
+#. TRANSLATORS: %u is the number of files.
+#: src/main.c
+#, c-format
+msgid "Found %u file\n"
+msgid_plural "Found %u files\n"
+msgstr[0] "Найден %u файл\n"
+msgstr[1] "Найдено %u файла\n"
+msgstr[2] "Найдено %u файлов\n"

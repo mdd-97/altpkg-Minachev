@@ -1,0 +1,53 @@
+#define ENABLE_DETAILS 1
+#define PACKAGE "rdsu-locale"
+gcc -DHAVE_CONFIG_H -I. -I/tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/src -I..  -DLOCALEDIR=\"/tmp/.private/user/tmp.KR6EaUfOJm/autotools/locale\"  -Wall -Wextra -g -O2 -MT rdsu_locale-main.o -MD -MP -MF .deps/rdsu_locale-main.Tpo -c -o rdsu_locale-main.o `test -f 'main.c' || echo '/tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/src/'`main.c
+  test -z "/tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/po/ru.gmo" || make /tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/po/ru.gmo
+cd /tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/po && rm -f ru.gmo && /bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+Пример каталога сообщений
+Проверьте локальные файлы сейчас.
+Вывод готов.
+Подробный режим включён.
+Найдено 0 файлов
+Найден 1 файл
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+/* #undef ENABLE_DETAILS */
+#define PACKAGE "rdsu-locale"
+gcc -DHAVE_CONFIG_H -I. -I/tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/src -I..  -DLOCALEDIR=\"/tmp/.private/user/tmp.KR6EaUfOJm/autotools/locale\"  -Wall -Wextra -g -O2 -MT rdsu_locale-main.o -MD -MP -MF .deps/rdsu_locale-main.Tpo -c -o rdsu_locale-main.o `test -f 'main.c' || echo '/tmp/.private/user/tmp.KR6EaUfOJm/autotools/source/src/'`main.c
+Пример каталога сообщений
+Проверьте локальные файлы сейчас.
+Вывод готов.
+Найдено 0 файлов
+Найден 1 файл
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+--- /tmp/.private/user/tmp.KR6EaUfOJm/autotools/disable/config.h	2026-12-15 16:58:09.701611595 +0000
++++ /tmp/.private/user/tmp.KR6EaUfOJm/autotools/enable/config.h	2026-12-15 16:58:00.743635354 +0000
+@@ -2,7 +2,7 @@
+ /* config.h.in.  Generated from configure.ac by autoheader.  */
+ 
+ /* Show detailed mode message */
+-/* #undef ENABLE_DETAILS */
++#define ENABLE_DETAILS 1
+ 
+ /* Define to 1 if translation of program messages to the user's native
+    language is requested. */
+exit=0

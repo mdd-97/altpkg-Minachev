@@ -1,0 +1,97 @@
++ set -euo pipefail
++ export LC_ALL=C TZ=UTC
++ LC_ALL=C
++ TZ=UTC
++ unset LANGUAGE
++ root=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09
++ group=trace
++ tmp=/home/user/rdsu-lab09.kc4WaHkO/experiments/trace
++ mkdir -p /home/user/rdsu-lab09.kc4WaHkO/experiments/trace
++ cd /home/user/rdsu-lab09.kc4WaHkO/experiments/trace
++ fixtures=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures
++ case $group in
++ for variant in first second
++ compile_i18n /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial.c /home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first demo-first
++ cc -Wall -Wextra '-DDOMAIN="rdsu-locale"' '-DLOCALEDIR="/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first"' /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial.c -o demo-first
++ same_three demo-first
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup C.UTF-8 demo-first
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=C.UTF-8 ./demo-first
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en demo-first.C.UTF-8.txt
++ printf '%s %s: diff exit=0\n' demo-first C.UTF-8
+demo-first C.UTF-8: diff exit=0
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup ru_RU.UTF-8 demo-first
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=ru_RU.UTF-8 ./demo-first
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en demo-first.ru_RU.UTF-8.txt
++ printf '%s %s: diff exit=0\n' demo-first ru_RU.UTF-8
+demo-first ru_RU.UTF-8: diff exit=0
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup de_DE.UTF-8 demo-first
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=de_DE.UTF-8 ./demo-first
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en demo-first.de_DE.UTF-8.txt
++ printf '%s %s: diff exit=0\n' demo-first de_DE.UTF-8
+demo-first de_DE.UTF-8: diff exit=0
++ cat demo-first.C.UTF-8.txt
+Message catalog demo
+Inspect the local files.
+Use the help menu.
+Found 1 files
+Found 2 files
+Found 3 files
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=ru_RU.UTF-8 strace -e trace=openat -y -o first.trace ./demo-first
++ grep LC_MESSAGES/rdsu-locale.mo first.trace
++ tee first.paths
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ru_RU.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ru_RU.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ru_RU/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ru.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ru.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ru/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++ test -s first.paths
++ grep -v ENOENT first.paths
++ grep -vF /home/user/rdsu-lab09.kc4WaHkO/experiments/trace/first/ first.paths
++ for variant in first second
++ compile_i18n /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial.c /home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second demo-second
++ cc -Wall -Wextra '-DDOMAIN="rdsu-locale"' '-DLOCALEDIR="/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second"' /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial.c -o demo-second
++ same_three demo-second
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup C.UTF-8 demo-second
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=C.UTF-8 ./demo-second
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en demo-second.C.UTF-8.txt
++ printf '%s %s: diff exit=0\n' demo-second C.UTF-8
+demo-second C.UTF-8: diff exit=0
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup ru_RU.UTF-8 demo-second
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=ru_RU.UTF-8 ./demo-second
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en demo-second.ru_RU.UTF-8.txt
++ printf '%s %s: diff exit=0\n' demo-second ru_RU.UTF-8
+demo-second ru_RU.UTF-8: diff exit=0
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup de_DE.UTF-8 demo-second
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=de_DE.UTF-8 ./demo-second
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en demo-second.de_DE.UTF-8.txt
++ printf '%s %s: diff exit=0\n' demo-second de_DE.UTF-8
+demo-second de_DE.UTF-8: diff exit=0
++ cat demo-second.C.UTF-8.txt
+Message catalog demo
+Inspect the local files.
+Use the help menu.
+Found 1 files
+Found 2 files
+Found 3 files
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=ru_RU.UTF-8 strace -e trace=openat -y -o second.trace ./demo-second
++ grep LC_MESSAGES/rdsu-locale.mo second.trace
++ tee second.paths
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ru_RU.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ru_RU.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ru_RU/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ru.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ru.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/rdsu-lab09.kc4WaHkO/experiments/trace>, "/home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ru/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++ test -s second.paths
++ grep -v ENOENT second.paths
++ grep -vF /home/user/rdsu-lab09.kc4WaHkO/experiments/trace/second/ second.paths
++ diff -u /dev/fd/63 second.paths
+++ sed 's|/trace/first/|/trace/second/|' first.paths
+exit=0

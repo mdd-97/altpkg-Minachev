@@ -1,0 +1,31 @@
+demo-first C.UTF-8: diff exit=0
+demo-first ru_RU.UTF-8: diff exit=0
+demo-first de_DE.UTF-8: diff exit=0
+Message catalog demo
+Inspect the local files.
+Use the help menu.
+Found 1 files
+Found 2 files
+Found 3 files
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/first/ru_RU.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/first/ru_RU.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/first/ru_RU/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/first/ru.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/first/ru.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/first/ru/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+demo-second C.UTF-8: diff exit=0
+demo-second ru_RU.UTF-8: diff exit=0
+demo-second de_DE.UTF-8: diff exit=0
+Message catalog demo
+Inspect the local files.
+Use the help menu.
+Found 1 files
+Found 2 files
+Found 3 files
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/second/ru_RU.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/second/ru_RU.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/second/ru_RU/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/second/ru.UTF-8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/second/ru.utf8/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</tmp/.private/user/tmp.uZJNKxJd2Q/trace>, "/tmp/.private/user/tmp.uZJNKxJd2Q/trace/second/ru/LC_MESSAGES/rdsu-locale.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+exit=0

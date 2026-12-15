@@ -1,0 +1,111 @@
++ set -euo pipefail
++ export LC_ALL=C TZ=UTC
++ LC_ALL=C
++ TZ=UTC
++ unset LANGUAGE
++ root=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09
++ group=locale
++ tmp=/home/user/rdsu-lab09.kc4WaHkO/experiments/locale
++ mkdir -p /home/user/rdsu-lab09.kc4WaHkO/experiments/locale
++ cd /home/user/rdsu-lab09.kc4WaHkO/experiments/locale
++ fixtures=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures
++ case $group in
++ locale
+LANG=ru_RU.UTF-8
+LC_CTYPE="C"
+LC_NUMERIC="C"
+LC_TIME="C"
+LC_COLLATE="C"
+LC_MONETARY="C"
+LC_MESSAGES="C"
+LC_PAPER="C"
+LC_NAME="C"
+LC_ADDRESS="C"
+LC_TELEPHONE="C"
+LC_MEASUREMENT="C"
+LC_IDENTIFICATION="C"
+LC_ALL=C
++ locale -a
++ grep -Ex 'C[.]utf8|ru_RU[.]utf8|de_DE[.]utf8'
+C.utf8
+de_DE.utf8
+ru_RU.utf8
++ rpm -qf /usr/lib/locale/ru_RU
+glibc-locales-2.38.0.223.f053ff-alt1.p11.1.x86_64
++ printf 'z\nB\na\nA\nb\n'
++ for cat in C ru_RU.UTF-8
++ printf '\nLC_COLLATE=%s\n' C
+
+LC_COLLATE=C
++ env -u LC_ALL LANG=C LC_COLLATE=C sort sort.in
++ tee sort.C
+A
+B
+a
+b
+z
++ printf 'LC_TIME=%s\n' C
+LC_TIME=C
++ env -u LC_ALL LANG=C LC_TIME=C date '--date=2026-12-15 12:00:00 UTC' '+%A %d %B %Y'
++ tee date.C
+Tuesday 15 December 2026
++ printf 'LC_NUMERIC=%s\n' C
+LC_NUMERIC=C
++ env -u LC_ALL LANG=C LC_NUMERIC=C /usr/bin/printf '%.2f\n' 1.5
++ tee number.C
+1.50
++ for cat in C ru_RU.UTF-8
++ printf '\nLC_COLLATE=%s\n' ru_RU.UTF-8
+
+LC_COLLATE=ru_RU.UTF-8
++ env -u LC_ALL LANG=C LC_COLLATE=ru_RU.UTF-8 sort sort.in
++ tee sort.ru_RU.UTF-8
+a
+A
+b
+B
+z
++ printf 'LC_TIME=%s\n' ru_RU.UTF-8
+LC_TIME=ru_RU.UTF-8
++ env -u LC_ALL LANG=C LC_TIME=ru_RU.UTF-8 date '--date=2026-12-15 12:00:00 UTC' '+%A %d %B %Y'
++ tee date.ru_RU.UTF-8
+Вторник 15 декабря 2026
++ printf 'LC_NUMERIC=%s\n' ru_RU.UTF-8
+LC_NUMERIC=ru_RU.UTF-8
++ env -u LC_ALL LANG=C LC_NUMERIC=ru_RU.UTF-8 /usr/bin/printf '%.2f\n' 1.5
++ tee number.ru_RU.UTF-8
+1,50
++ for file in sort date number
++ cmp -s sort.C sort.ru_RU.UTF-8
++ for file in sort date number
++ cmp -s date.C date.ru_RU.UTF-8
++ for file in sort date number
++ cmp -s number.C number.ru_RU.UTF-8
++ cc -Wall -Wextra /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/plain.c -o plain
++ same_three plain
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup C.UTF-8 plain
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=C.UTF-8 ./plain
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en plain.C.UTF-8.txt
++ printf '%s %s: diff exit=0\n' plain C.UTF-8
+plain C.UTF-8: diff exit=0
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup ru_RU.UTF-8 plain
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=ru_RU.UTF-8 ./plain
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en plain.ru_RU.UTF-8.txt
++ printf '%s %s: diff exit=0\n' plain ru_RU.UTF-8
+plain ru_RU.UTF-8: diff exit=0
++ for lang in C.UTF-8 ru_RU.UTF-8 de_DE.UTF-8
++ lookup de_DE.UTF-8 plain
++ env -u LC_ALL -u LANGUAGE LANG=C.UTF-8 LC_MESSAGES=de_DE.UTF-8 ./plain
++ diff -u /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/check/fixtures/initial-en plain.de_DE.UTF-8.txt
++ printf '%s %s: diff exit=0\n' plain de_DE.UTF-8
+plain de_DE.UTF-8: diff exit=0
++ cat plain.C.UTF-8.txt
+Message catalog demo
+Inspect the local files.
+Use the help menu.
+Found 1 files
+Found 2 files
+Found 3 files
+exit=0

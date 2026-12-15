@@ -1,0 +1,3 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        32G   28G  2.0G  94% /
+off-disk-retry exit=0

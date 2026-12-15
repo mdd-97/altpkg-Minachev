@@ -1,0 +1,2 @@
+hasher-privd: check_cwd: /dev/shm/rdsu-lab09.mACJx2so/chroot: prefix mismatch, working directory should start with one of directories listed in colon-separated prefix list (~:/tmp/.private)
+hsh-initroot: Unpack of setup_2.2.21-alt1%3ap11+348780.100.1.1@1716835182_noarch.rpm failed.

@@ -1,0 +1,10 @@
+--- /home/user/rdsu-lab09.kc4WaHkO/fuzzy.TcYoXuUk/original.po	2026-12-15 19:46:28.982090251 +0300
++++ /home/user/rdsu-lab09.kc4WaHkO/fuzzy.TcYoXuUk/po/ru.po	2026-12-15 19:46:28.996090210 +0300
+@@ -15,6 +15,7 @@
+ 
+ #. TRANSLATORS: Heading of the command-line demo.
+ #: src/main.c
++#, fuzzy
+ msgid "Message catalog demo"
+ msgstr "Пример каталога сообщений"
+ 

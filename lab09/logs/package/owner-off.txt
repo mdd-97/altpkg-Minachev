@@ -1,0 +1,1 @@
+rdsu-locale 1.0-alt1 x86_64

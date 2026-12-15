@@ -1,0 +1,11 @@
+A	.gear/rules
+A	.gitignore
+A	Makefile.am
+A	configure.ac
+A	po/LINGUAS
+A	po/Makevars
+A	po/POTFILES.in
+A	po/ru.po
+A	rdsu-locale.spec
+A	src/Makefile.am
+A	src/main.c

@@ -1,0 +1,17 @@
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Detailed mode is enabled.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files

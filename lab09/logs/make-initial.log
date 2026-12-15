@@ -1,0 +1,91 @@
+make  all-recursive
+make[1]: Entering directory '/home/user/rdsu-lab09.kc4WaHkO/build-first'
+Making all in src
+make[2]: Entering directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/src'
+gcc -DHAVE_CONFIG_H -I. -I/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/src -I..  -DLOCALEDIR=\"/usr/share/locale\"  -Wall -Wextra -g -O2 -MT rdsu_locale-main.o -MD -MP -MF .deps/rdsu_locale-main.Tpo -c -o rdsu_locale-main.o `test -f 'main.c' || echo '/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/src/'`main.c
+mv -f .deps/rdsu_locale-main.Tpo .deps/rdsu_locale-main.Po
+gcc -Wall -Wextra -g -O2   -o rdsu-locale rdsu_locale-main.o  
+make[2]: Leaving directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/src'
+Making all in po
+make[2]: Entering directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/po'
+make rdsu-locale.pot-update
+make[3]: Entering directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/po'
+sed -e '/^#/d' /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/remove-potcdate.sin > t-remove-potcdate.sed
+mv t-remove-potcdate.sed remove-potcdate.sed
+package_gnu=""; \
+test -n "$package_gnu" || { \
+  if { if (LC_ALL=C find --version) 2>/dev/null | grep GNU >/dev/null; then \
+         LC_ALL=C find -L /home/user/rdsu-lab09.kc4WaHkO/repo/lab09 -maxdepth 1 -type f -size -10000000c -exec grep -i 'GNU rdsu-locale' /dev/null '{}' ';' 2>/dev/null; \
+       else \
+         LC_ALL=C grep -i 'GNU rdsu-locale' /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/* 2>/dev/null; \
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n 'mdd97@yandex.ru' || test 'mdd97@yandex.ru' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address='mdd97@yandex.ru'; \
+else \
+  msgid_bugs_address='mdd97@yandex.ru'; \
+fi; \
+case `/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /bin/xgettext --default-domain=rdsu-locale --directory=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09 \
+      --add-comments=TRANSLATORS: \
+      --files-from=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/POTFILES.in \
+      --copyright-holder='Damir Minachev' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS  \
+    ;; \
+  *) \
+    /bin/xgettext --default-domain=rdsu-locale --directory=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09 \
+      --add-comments=TRANSLATORS: \
+      --files-from=/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/POTFILES.in \
+      --copyright-holder='Damir Minachev' \
+      --package-name="${package_prefix}rdsu-locale" \
+      --package-version='1.0' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS  \
+    ;; \
+esac
+test ! -f rdsu-locale.po || { \
+  if test -f /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot-header; then \
+    sed -e '1,/^#$/d' < rdsu-locale.po > rdsu-locale.1po && \
+    cat /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot-header rdsu-locale.1po > rdsu-locale.po && \
+    rm -f rdsu-locale.1po \
+    || exit 1; \
+  fi; \
+  if test -f /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot; then \
+    sed -f remove-potcdate.sed < /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot > rdsu-locale.1po && \
+    sed -f remove-potcdate.sed < rdsu-locale.po > rdsu-locale.2po && \
+    if cmp rdsu-locale.1po rdsu-locale.2po >/dev/null 2>&1; then \
+      rm -f rdsu-locale.1po rdsu-locale.2po rdsu-locale.po; \
+    else \
+      rm -f rdsu-locale.1po rdsu-locale.2po /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot && \
+      mv rdsu-locale.po /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot; \
+    fi; \
+  else \
+    mv rdsu-locale.po /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot; \
+  fi; \
+}
+make[3]: Leaving directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/po'
+test ! -f /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/rdsu-locale.pot || \
+  test -z "/home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/ru.gmo" || make /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/ru.gmo
+make[3]: Entering directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/po'
+cd /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po && /bin/msgmerge --update  --lang=ru --previous ru.po rdsu-locale.pot
+. done.
+cd /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po && rm -f ru.gmo && /bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+ru.1po: 5 translated messages.
+make[3]: Leaving directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/po'
+touch /home/user/rdsu-lab09.kc4WaHkO/repo/lab09/po/stamp-po
+make[2]: Leaving directory '/home/user/rdsu-lab09.kc4WaHkO/build-first/po'
+make[2]: Entering directory '/home/user/rdsu-lab09.kc4WaHkO/build-first'
+make[2]: Leaving directory '/home/user/rdsu-lab09.kc4WaHkO/build-first'
+make[1]: Leaving directory '/home/user/rdsu-lab09.kc4WaHkO/build-first'

@@ -1,0 +1,144 @@
++ ./configure --build=x86_64-alt-linux --host=x86_64-alt-linux --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/lib --localstatedir=/var/lib --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --disable-silent-rules --runstatedir=/var/run --without-included-gettext --enable-details
++ ./configure --build=x86_64-alt-linux --host=x86_64-alt-linux --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/lib --localstatedir=/var/lib --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --disable-silent-rules --runstatedir=/var/run --without-included-gettext --disable-details
+glibc-locales-2.38.0.223.f053ff-alt1.p11.1.x86_64
+C.utf8
+de_DE.utf8
+ru_RU.utf8
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/msgmerge --update  --lang=ru --previous ru.po rdsu-locale.pot
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+installing ru.gmo as /usr/src/tmp/rdsu-locale-buildroot/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+rdsu-locale-1.0-alt1.x86_64
+<13>Dec 15 16:59:45 rpm: rdsu-locale-1.0-alt1 1797353783 removed
+previous variant removed inside Hasher
+<13>Dec 15 16:59:46 rpm: rdsu-locale-1.0-alt1 1797353317 installed
+on rpm -i exit=0
+rdsu-locale 1.0-alt1 x86_64
+on LC_MESSAGES=C.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Detailed mode is enabled.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+diff exit=0
+on LC_MESSAGES=ru_RU.UTF-8
+Пример каталога сообщений
+Проверьте локальные файлы сейчас.
+Вывод готов.
+Подробный режим включён.
+Найдено 0 файлов
+Найден 1 файл
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+diff exit=0
+on LC_MESSAGES=de_DE.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Detailed mode is enabled.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+diff exit=0
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/rdsu-locale
+/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+/usr/bin/msgmerge --update  --lang=ru --previous ru.po rdsu-locale.pot
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-locale.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+installing ru.gmo as /usr/src/tmp/rdsu-locale-buildroot/usr/share/locale/ru/LC_MESSAGES/rdsu-locale.mo
+rdsu-locale-1.0-alt1.x86_64
+<13>Dec 15 16:59:51 rpm: rdsu-locale-1.0-alt1 1797353317 removed
+previous variant removed inside Hasher
+<13>Dec 15 16:59:52 rpm: rdsu-locale-1.0-alt1 1797353783 installed
+off rpm -i exit=0
+rdsu-locale 1.0-alt1 x86_64
+off LC_MESSAGES=C.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+diff exit=0
+off LC_MESSAGES=ru_RU.UTF-8
+Пример каталога сообщений
+Проверьте локальные файлы сейчас.
+Вывод готов.
+Найдено 0 файлов
+Найден 1 файл
+Найдено 2 файла
+Найдено 4 файла
+Найдено 5 файлов
+Найдено 11 файлов
+Найдено 12 файлов
+Найдено 14 файлов
+Найден 21 файл
+Найдено 22 файла
+Найдено 25 файлов
+Найден 101 файл
+Найдено 111 файлов
+diff exit=0
+off LC_MESSAGES=de_DE.UTF-8
+Message catalog demo
+Inspect the local files now.
+Output is ready.
+Found 0 files
+Found 1 file
+Found 2 files
+Found 4 files
+Found 5 files
+Found 11 files
+Found 12 files
+Found 14 files
+Found 21 files
+Found 22 files
+Found 25 files
+Found 101 files
+Found 111 files
+diff exit=0
+exit=0
